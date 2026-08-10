@@ -11,9 +11,11 @@
 
 
 using System.Drawing;
-using System.Drawing.Imaging;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Imaging;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Provides render functionallity for the Ribbon control

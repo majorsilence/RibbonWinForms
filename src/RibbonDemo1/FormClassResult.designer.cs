@@ -1,5 +1,5 @@
-﻿using System.ComponentModel;
-using System.Windows.Forms;
+using System.ComponentModel;
+using Majorsilence.Forms;
 
 namespace RibbonDemo
 {
@@ -31,26 +31,26 @@ namespace RibbonDemo
         /// </summary>
         private void InitializeComponent()
         {
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.textBox1 = new Majorsilence.Forms.TextBox();
             this.SuspendLayout();
             // 
             // textBox1
             // 
-            this.textBox1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.textBox1.Font = new System.Drawing.Font("Courier New", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBox1.Dock = Majorsilence.Forms.DockStyle.Fill;
+            this.textBox1.Font = new Majorsilence.Forms.Drawing.Font("Courier New", 9.75F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox1.Location = new System.Drawing.Point(0, 0);
             this.textBox1.Multiline = true;
             this.textBox1.Name = "textBox1";
-            this.textBox1.ScrollBars = System.Windows.Forms.ScrollBars.Both;
+            this.textBox1.ScrollBars = Majorsilence.Forms.ScrollBars.Both;
             this.textBox1.Size = new System.Drawing.Size(727, 459);
             this.textBox1.TabIndex = 0;
             this.textBox1.WordWrap = false;
-            this.textBox1.KeyDown += new System.Windows.Forms.KeyEventHandler(this.textBox1_KeyDown);
+            this.textBox1.KeyDown += new Majorsilence.Forms.KeyEventHandler(this.textBox1_KeyDown);
             // 
             // FormClassResult
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(727, 459);
             this.Controls.Add(this.textBox1);
             this.Name = "FormClassResult";

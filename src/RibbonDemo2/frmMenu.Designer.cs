@@ -1,5 +1,7 @@
-﻿using System.ComponentModel;
-using System.Windows.Forms;
+using System.ComponentModel;
+using Majorsilence.Forms.Ribbons;
+using Ribbon = Majorsilence.Forms.Ribbons.Ribbon;
+using Majorsilence.Forms;
 
 namespace RibbonDemo2
 {
@@ -31,10 +33,10 @@ namespace RibbonDemo2
         /// </summary>
         private void InitializeComponent()
         {
-            this.btMainDemo = new System.Windows.Forms.Button();
-            this.cmbColor = new System.Windows.Forms.ComboBox();
-            this.cmbOrbStyle = new System.Windows.Forms.ComboBox();
-            this.lblDescription = new System.Windows.Forms.Label();
+            this.btMainDemo = new Majorsilence.Forms.Button();
+            this.cmbColor = new Majorsilence.Forms.ComboBox();
+            this.cmbOrbStyle = new Majorsilence.Forms.ComboBox();
+            this.lblDescription = new Majorsilence.Forms.Label();
             this.SuspendLayout();
             // 
             // btMainDemo
@@ -49,7 +51,7 @@ namespace RibbonDemo2
             // 
             // cmbColor
             // 
-            this.cmbColor.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbColor.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             this.cmbColor.FormattingEnabled = true;
             this.cmbColor.Location = new System.Drawing.Point(113, 38);
             this.cmbColor.Name = "cmbColor";
@@ -58,7 +60,7 @@ namespace RibbonDemo2
             // 
             // cmbOrbStyle
             // 
-            this.cmbOrbStyle.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbOrbStyle.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             this.cmbOrbStyle.FormattingEnabled = true;
             this.cmbOrbStyle.Location = new System.Drawing.Point(15, 38);
             this.cmbOrbStyle.Name = "cmbOrbStyle";
@@ -77,14 +79,14 @@ namespace RibbonDemo2
             // frmMenu
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(289, 261);
             this.Controls.Add(this.cmbColor);
             this.Controls.Add(this.cmbOrbStyle);
             this.Controls.Add(this.lblDescription);
             this.Controls.Add(this.btMainDemo);
             this.Name = "frmMenu";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.StartPosition = Majorsilence.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmMenu";
             this.ResumeLayout(false);
             this.PerformLayout();

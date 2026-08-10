@@ -12,9 +12,11 @@
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Drawing;
-using System.Windows.Forms.VisualStyles;
+using Majorsilence.Forms.VisualStyles;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonCheckBox
         : RibbonItem
@@ -44,11 +46,11 @@ namespace System.Windows.Forms
         #region Events
 
         /// <summary>
-        /// Raised when the <see cref="System.Windows.Forms.CheckBox.Checked"/> property value has changed
+        /// Raised when the <see cref="Majorsilence.Forms.CheckBox.Checked"/> property value has changed
         /// </summary>
         public event EventHandler CheckBoxCheckChanged;
         /// <summary>
-        /// Raised when the <see cref="System.Windows.Forms.CheckBox.Checked"/> property value is changing
+        /// Raised when the <see cref="Majorsilence.Forms.CheckBox.Checked"/> property value is changing
         /// </summary>
         public event CancelEventHandler CheckBoxCheckChanging;
 

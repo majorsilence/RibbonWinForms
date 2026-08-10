@@ -12,9 +12,11 @@
 
 using System.ComponentModel;
 using System.ComponentModel.Design;
-using System.Windows.Forms.Design.Behavior;
+using Majorsilence.Forms.Design;
+using Majorsilence.Forms.Design.Behavior;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonTabDesigner
         : ComponentDesigner

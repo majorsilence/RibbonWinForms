@@ -1,6 +1,7 @@
-﻿using System.Drawing;
+using System.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public delegate void RibbonElementPopupEventHandler(object sender, RibbonElementPopupEventArgs e);
 

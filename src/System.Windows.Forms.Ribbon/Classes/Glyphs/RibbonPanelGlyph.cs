@@ -1,8 +1,11 @@
 using System.Drawing;
-using System.Drawing.Drawing2D;
-using System.Windows.Forms.Design.Behavior;
+using SystemFonts = Majorsilence.Forms.SystemFonts;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Drawing2D;
+using Majorsilence.Forms.Design.Behavior;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonPanelGlyph
         : Glyph

@@ -13,8 +13,9 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Represents a context on the Ribbon

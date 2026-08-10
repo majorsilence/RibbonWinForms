@@ -1,5 +1,6 @@
-﻿using System.Drawing;
-using System.Windows.Forms;
+using System.Drawing;
+using ContentAlignment = Majorsilence.Forms.ContentAlignment;
+using Majorsilence.Forms;
 
 namespace RibbonDemo2
 {

@@ -1,4 +1,4 @@
-﻿// *********************************
+// *********************************
 // Message from Original Author:
 //
 // 2008 Jose Menendez Poo
@@ -9,7 +9,9 @@
 // Original project from http://ribbon.codeplex.com/
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
-namespace System.Windows.Forms
+using System;
+
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonProfesionalRendererColorTableJellyBelly
         : RibbonProfesionalRendererColorTable

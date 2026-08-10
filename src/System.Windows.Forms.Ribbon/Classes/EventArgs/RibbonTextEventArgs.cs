@@ -1,6 +1,8 @@
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonTextEventArgs
         : RibbonItemBoundsEventArgs

@@ -1,7 +1,8 @@
 using System.Collections.Generic;
-using System.Windows.Forms.RibbonHelpers;
+using Majorsilence.Forms.Ribbons.RibbonHelpers;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Manages opened popups

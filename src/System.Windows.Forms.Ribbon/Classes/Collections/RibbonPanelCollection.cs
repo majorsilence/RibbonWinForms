@@ -11,9 +11,10 @@
 
 
 using System.ComponentModel;
-using System.Windows.Forms.Classes.Collections;
+using Majorsilence.Forms.Ribbons.Collections;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Represents a collection of RibbonPanel objects

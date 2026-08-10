@@ -11,10 +11,11 @@
 
 using System.ComponentModel;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
-    [Designer(typeof(RibbonOrbMenuItemDesigner))]
     public class RibbonOrbMenuItem
         : RibbonButton
     {

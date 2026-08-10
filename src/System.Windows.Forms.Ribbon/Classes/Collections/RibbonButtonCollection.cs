@@ -12,8 +12,9 @@
 
 using System.Collections.Generic;
 using System.ComponentModel;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonButtonCollection : RibbonItemCollection
     {

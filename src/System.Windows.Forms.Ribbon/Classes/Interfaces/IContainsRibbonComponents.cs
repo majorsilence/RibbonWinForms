@@ -12,8 +12,9 @@
 
 using System.Collections.Generic;
 using System.ComponentModel;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Used to extract all child components from RibbonItem objects

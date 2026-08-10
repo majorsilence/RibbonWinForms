@@ -11,8 +11,9 @@
 
 
 using System.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Interface that every drawable ribbon element must implement

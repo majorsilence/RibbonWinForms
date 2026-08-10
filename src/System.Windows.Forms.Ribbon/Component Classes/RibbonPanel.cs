@@ -13,11 +13,12 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     [DesignTimeVisible(false)]
-    [Designer(typeof(RibbonPanelDesigner))]
     public class RibbonPanel :
         Component, IRibbonElement, IContainsSelectableRibbonItems, IContainsRibbonComponents
     {

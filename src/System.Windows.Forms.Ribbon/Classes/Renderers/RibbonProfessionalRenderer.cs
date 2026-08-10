@@ -11,13 +11,17 @@
 
 
 using System.Drawing;
-using System.Drawing.Drawing2D;
-using System.Drawing.Text;
+using Majorsilence.Forms.VisualStyles;
+using SystemColors = Majorsilence.Forms.SystemColors;
+using SystemFonts = Majorsilence.Forms.SystemFonts;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Drawing2D;
+using Majorsilence.Forms.Drawing.Text;
 using System.Text.RegularExpressions;
-using System.Windows.Forms.RibbonHelpers;
-using System.Windows.Forms.VisualStyles;
+using Majorsilence.Forms.Ribbons.RibbonHelpers;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonProfessionalRenderer
          : RibbonRenderer

@@ -1,5 +1,8 @@
-﻿using System;
-using System.Windows.Forms;
+using System;
+using Majorsilence.Forms.Ribbons;
+using Ribbon = Majorsilence.Forms.Ribbons.Ribbon;
+using Theme = Majorsilence.Forms.Ribbons.Theme;
+using Majorsilence.Forms;
 
 namespace RibbonDemo2
 {
@@ -24,12 +27,24 @@ namespace RibbonDemo2
             cmbColor.SelectedIndex = cmbOrbStyle.Items.Count - 1;
         }
 
+        private void ApplySelectedTheme(Form f)
+        {
+            if (f == null)
+                return;
+            ApplySelectedTheme(f.Controls);
+        }
+
         private void ApplySelectedTheme(Control c)
         {
             if (c == null)
                 return;
+            ApplySelectedTheme(c.Controls);
+        }
+
+        private void ApplySelectedTheme(Control.ControlCollection controls)
+        {
             Ribbon ribbon = null;
-            foreach (Control child in c.Controls)
+            foreach (Control child in controls)
             {
                 ribbon = child as Ribbon;
                 if (ribbon != null)

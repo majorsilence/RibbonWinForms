@@ -11,8 +11,10 @@
 
 using System.ComponentModel;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Large menu item with a description below the text

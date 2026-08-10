@@ -10,9 +10,10 @@
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
 using System.Drawing;
-using System.Windows.Forms.RibbonHelpers;
+using Majorsilence.Forms.Ribbons.RibbonHelpers;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Minimise, Maximise, Restore and Close buttons in the Ribbon caption area

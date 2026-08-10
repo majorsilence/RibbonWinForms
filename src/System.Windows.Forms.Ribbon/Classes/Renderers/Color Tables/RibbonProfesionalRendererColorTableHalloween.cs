@@ -10,8 +10,9 @@
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
 using System.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonProfesionalRendererColorTableHalloween
         : RibbonProfesionalRendererColorTable

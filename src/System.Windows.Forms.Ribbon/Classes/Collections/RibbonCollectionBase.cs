@@ -1,8 +1,9 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System;
 
-namespace System.Windows.Forms.Classes.Collections
+namespace Majorsilence.Forms.Ribbons.Collections
 {
     /// <summary>
     /// Base class for Ribbon items collections. Including Tab and Panel.

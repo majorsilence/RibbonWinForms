@@ -11,8 +11,10 @@
 
 using System.ComponentModel;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonTextBox
     : RibbonItem
@@ -90,10 +92,10 @@ namespace System.Windows.Forms
         //
         // Summary:
         //     Gets or sets the character used to mask characters of a password in a single-line
-        //     System.Windows.Forms.TextBox control.
+        //     Majorsilence.Forms.TextBox control.
         //
         // Returns:
-        //     The character used to mask characters entered in a single-line System.Windows.Forms.TextBox
+        //     The character used to mask characters entered in a single-line Majorsilence.Forms.TextBox
         //     control. Set the value of this property to 0 (character value) if you do
         //     not want the control to mask characters as they are typed. Equals 0 (character
         //     value) by default.

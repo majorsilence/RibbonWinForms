@@ -13,14 +13,15 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Represents a tab that can contain RibbonPanel objects
     /// </summary>
     [DesignTimeVisible(false)]
-    [Designer(typeof(RibbonTabDesigner))]
     public class RibbonTab : Component, IRibbonElement, IRibbonToolTip, IContainsRibbonComponents
     {
         #region Fields

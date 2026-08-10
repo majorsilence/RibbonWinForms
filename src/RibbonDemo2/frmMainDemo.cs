@@ -1,5 +1,6 @@
-﻿using System;
-using System.Windows.Forms;
+using System;
+using Majorsilence.Forms.Ribbons;
+using Majorsilence.Forms;
 using RibbonDemo2.Properties;
 
 namespace RibbonDemo2
@@ -92,7 +93,9 @@ namespace RibbonDemo2
         {
             foreach(var c in panel1.Controls)
             {
-                if (c is Form form)
+                // Majorsilence.Forms.Form is not a Control, so a control collection can never contain
+                // one; close the form each hosted control belongs to instead.
+                if (c is Control child && child.FindForm () is { } form)
                 {
                     form.Close();
                     form.Dispose();

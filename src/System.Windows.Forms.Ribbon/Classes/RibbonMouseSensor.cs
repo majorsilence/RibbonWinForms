@@ -1,7 +1,9 @@
 using System.Collections.Generic;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Provides mouse functionality to RibbonTab, RibbonPanel and RibbonItem objects on a specified Control

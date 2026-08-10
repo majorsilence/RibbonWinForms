@@ -11,8 +11,10 @@
 
 
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <remarks>Ribbon rendering event data</remarks>
     public class RibbonRenderEventArgs

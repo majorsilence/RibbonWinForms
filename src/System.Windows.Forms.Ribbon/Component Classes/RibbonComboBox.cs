@@ -12,10 +12,10 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
-    [Designer(typeof(RibbonComboBoxDesigner))]
     public class RibbonComboBox
         : RibbonTextBox, IContainsRibbonComponents, IDropDownRibbonItem
     {

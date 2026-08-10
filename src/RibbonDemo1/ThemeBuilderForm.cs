@@ -1,10 +1,11 @@
-﻿using System;
+using System;
+using Majorsilence.Forms.Ribbons;
 using System.Collections.Generic;
 using System.Drawing;
 using System.IO;
 using System.Text;
-using System.Windows.Forms;
-using System.Windows.Forms.RibbonHelpers;
+using Majorsilence.Forms;
+using Majorsilence.Forms.Ribbons.RibbonHelpers;
 
 namespace RibbonDemo
 {
@@ -223,7 +224,7 @@ namespace RibbonDemo
             sb.AppendLine("using System.Text;");
             sb.AppendLine("using System.Drawing;");
             sb.AppendLine();
-            sb.AppendLine("namespace System.Windows.Forms");
+            sb.AppendLine("namespace Majorsilence.Forms");
             sb.AppendLine("{");
             sb.AppendLine("    public class " + textBox1.Text + " : RibbonProfesionalRendererColorTable");
             sb.AppendLine("    {");

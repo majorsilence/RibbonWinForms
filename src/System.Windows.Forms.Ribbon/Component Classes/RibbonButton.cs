@@ -14,13 +14,14 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.ComponentModel.Design;
 using System.Drawing;
-using System.Drawing.Imaging;
-using System.Drawing.Text;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Imaging;
+using Majorsilence.Forms.Drawing.Text;
 using System.Text.RegularExpressions;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
-    [Designer(typeof(RibbonButtonDesigner))]
     public class RibbonButton : RibbonItem, IContainsRibbonComponents
     {
         #region Fields

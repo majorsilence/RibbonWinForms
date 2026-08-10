@@ -10,8 +10,9 @@
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
 using System.ComponentModel.Design;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     internal class RibbonOrbMenuItemDesigner
         : RibbonElementWithItemCollectionDesigner

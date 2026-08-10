@@ -11,9 +11,10 @@
 using System.Diagnostics;
 using System.ComponentModel;
 using System.Security.Permissions;
-using System.Windows.Forms.RibbonHelpers;
+using Majorsilence.Forms.Ribbons.RibbonHelpers;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonForm
         : Form, IRibbonForm

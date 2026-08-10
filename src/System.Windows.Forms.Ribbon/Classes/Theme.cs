@@ -1,4 +1,6 @@
-﻿namespace System.Windows.Forms
+using System;
+
+namespace Majorsilence.Forms.Ribbons
 {
     public class Theme
     {

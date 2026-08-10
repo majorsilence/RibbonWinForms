@@ -14,11 +14,11 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
 using System.Drawing.Design;
-using System.Windows.Forms.Classes.Collections;
+using Majorsilence.Forms.Ribbons.Collections;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
-    [Editor(typeof(RibbonItemCollectionEditor), typeof(UITypeEditor))]
     public class RibbonItemCollection
         : RibbonCollectionBase<RibbonItem>
     {

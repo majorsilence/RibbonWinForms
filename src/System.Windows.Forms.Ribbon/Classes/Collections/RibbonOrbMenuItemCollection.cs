@@ -1,12 +1,11 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Text;
 using System.ComponentModel;
 using System.Drawing.Design;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
-    [Editor(typeof(RibbonOrbMenuItemCollectionEditor), typeof(UITypeEditor))]
     public class RibbonOrbMenuItemCollection : RibbonItemCollection
     {
     }

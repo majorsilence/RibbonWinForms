@@ -11,13 +11,15 @@
 
 using System.Collections.Generic;
 using System.Drawing;
+using SystemColors = Majorsilence.Forms.SystemColors;
 using System.Globalization;
 using System.IO;
 using System.Text;
-using System.Windows.Forms.RibbonHelpers;
+using Majorsilence.Forms.Ribbons.RibbonHelpers;
 using System.Xml;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonProfesionalRendererColorTable
     {

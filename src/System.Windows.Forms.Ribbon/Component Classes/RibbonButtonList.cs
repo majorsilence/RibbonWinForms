@@ -13,14 +13,15 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
-using System.Windows.Forms.VisualStyles;
+using Majorsilence.Forms.VisualStyles;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Represents a list of buttons that can be navigated, an example being the Style Gallery in Word/Excel.
     /// </summary>
-    [Designer(typeof(RibbonButtonListDesigner))]
     public sealed class RibbonButtonList : RibbonItem,
         IContainsSelectableRibbonItems, IScrollableRibbonItem, IContainsRibbonComponents
     {

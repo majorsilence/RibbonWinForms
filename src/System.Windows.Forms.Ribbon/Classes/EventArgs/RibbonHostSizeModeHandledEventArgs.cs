@@ -1,4 +1,4 @@
-﻿// *********************************
+// *********************************
 // Message from Original Author:
 //
 // 2008 Jose Menendez Poo
@@ -11,8 +11,10 @@
 
 using System.ComponentModel;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class RibbonHostSizeModeHandledEventArgs : HandledEventArgs
     {

@@ -12,17 +12,19 @@
 
 using System.ComponentModel;
 using System.Drawing;
-using System.Drawing.Drawing2D;
-using System.Drawing.Text;
+using SystemFonts = Majorsilence.Forms.SystemFonts;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Drawing2D;
+using Majorsilence.Forms.Drawing.Text;
 using System.Security.Permissions;
-using System.Windows.Forms.RibbonHelpers;
+using Majorsilence.Forms.Ribbons.RibbonHelpers;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     /// <summary>
     /// Provides a Ribbon toolbar
     /// </summary>
-    [Designer(typeof(RibbonDesigner))]
     public class Ribbon
          : Control, IMessageFilter
     {
@@ -187,10 +189,9 @@ namespace System.Windows.Forms
 
                 Application.AddMessageFilter(this);
 
-                if (parent is Form)
+                var form = parent?.FindForm ();
+                if (form != null)
                 {
-                    var form = parent as Form;
-
                     form.KeyPreview = true;
 
                     form.FormClosing += (o, e) =>
@@ -637,7 +638,7 @@ namespace System.Windows.Forms
         {
             get
             {
-                IRibbonForm irf = Parent as IRibbonForm;
+                IRibbonForm irf = FindForm () as IRibbonForm;
 
                 if (irf != null)
                 {
@@ -1378,7 +1379,7 @@ namespace System.Windows.Forms
         }
 
         #region cr
-        private string cr => "Professional Ribbon\n\n2009 Jos?Manuel Menéndez Poo\nwww.menendezpoo.com";
+        private string cr => "Professional Ribbon\n\n2009 Jos?Manuel Menï¿½ndez Poo\nwww.menendezpoo.com";
 
         #endregion
 
@@ -2392,7 +2393,7 @@ namespace System.Windows.Forms
         /// <summary>
         /// Overriden. Raises the Paint event and draws all the Ribbon content
         /// </summary>
-        /// <param name="e">A <see cref="T:System.Windows.Forms.PaintEventArgs"></see> that contains the event data.</param>
+        /// <param name="e">A <see cref="T:Majorsilence.Forms.PaintEventArgs"></see> that contains the event data.</param>
         protected override void OnPaint(PaintEventArgs e)
         {
             if (_updatingSuspended) return;
@@ -2441,7 +2442,7 @@ namespace System.Windows.Forms
         /// <summary>
         /// Overriden. Raises the MouseMove event and tunnels the message to child elements
         /// </summary>
-        /// <param name="e">A <see cref="T:System.Windows.Forms.MouseEventArgs"></see> that contains the event data.</param>
+        /// <param name="e">A <see cref="T:Majorsilence.Forms.MouseEventArgs"></see> that contains the event data.</param>
         protected override void OnMouseMove(MouseEventArgs e)
         {
             //Console.WriteLine("Ribbon: " + e.Location.ToString());
@@ -2555,7 +2556,7 @@ namespace System.Windows.Forms
         /// <summary>
         /// Overriden. Raises the MouseUp event and tunnels the message to child elements
         /// </summary>
-        /// <param name="e">A <see cref="T:System.Windows.Forms.MouseEventArgs"></see> that contains the event data.</param>
+        /// <param name="e">A <see cref="T:Majorsilence.Forms.MouseEventArgs"></see> that contains the event data.</param>
         protected override void OnMouseUp(MouseEventArgs e)
         {
             base.OnMouseUp(e);
@@ -2662,7 +2663,7 @@ namespace System.Windows.Forms
             {
                 BorderMode = BorderMode;
 
-                if (Parent is IRibbonForm)
+                if (FindForm () is IRibbonForm)
                 {
                     FormHelper.Ribbon = this;
                 }
@@ -2670,10 +2671,7 @@ namespace System.Windows.Forms
 
             if (Parent != null)
             {
-                Control p = Parent;
-                while (p.Parent != null)
-                    p = p.Parent;
-                Form parentForm = p as Form;
+                Form? parentForm = Parent.FindForm ();
                 if (parentForm != null)
                     parentForm.Deactivate += parentForm_Deactivate;
             }

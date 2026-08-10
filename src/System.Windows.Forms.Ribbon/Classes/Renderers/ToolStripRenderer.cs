@@ -1,8 +1,11 @@
-﻿using System.Drawing;
-using System.Drawing.Drawing2D;
+using System.Drawing;
+using ContentAlignment = Majorsilence.Forms.ContentAlignment;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Drawing2D;
 using System.IO;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     public class ProToolstripRenderer : ToolStripProfessionalRenderer
     {
@@ -638,9 +641,9 @@ namespace System.Windows.Forms
 
         //Public Sub SetUpThemeColors(ByRef f As Form, ByVal blnRenderOnly As Boolean)
         //    If Not blnRenderOnly Then
-        //        Select Case System.Windows.Forms.ToolStripColors.Theme
-        //            Case System.Windows.Forms.ToolStripColors.Themes.Black
-        //                System.Windows.Forms.ToolStripColors.Theme(False) = Themes.Black
+        //        Select Case Majorsilence.Forms.Ribbons.ToolStripColors.Theme
+        //            Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.Black
+        //                Majorsilence.Forms.Ribbons.ToolStripColors.Theme(False) = Themes.Black
 
         //                'ForeColor
         //                clrBtn_FColorPressed_Selected = Color.FromArgb(0, 0, 0)
@@ -668,8 +671,8 @@ namespace System.Windows.Forms
         //                clrToolstripBtnGrad_Gold_Pressed = Color.FromArgb(255, 249, 144, 46)
         //                clrToolstripBtnBorder_Gold_Pressed = Color.FromArgb(255, 142, 129, 101)
 
-        //            Case System.Windows.Forms.ToolStripColors.Themes.Blue
-        //                System.Windows.Forms.ToolStripColors.Theme(False) = Themes.Blue
+        //            Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.Blue
+        //                Majorsilence.Forms.Ribbons.ToolStripColors.Theme(False) = Themes.Blue
 
         //                'ForeColor
         //                clrBtn_FColorPressed_Selected = Color.FromArgb(0, 25, 56)
@@ -697,8 +700,8 @@ namespace System.Windows.Forms
         //                clrToolstripBtnGrad_Gold_Pressed = Color.FromArgb(255, 249, 144, 46)
         //                clrToolstripBtnBorder_Gold_Pressed = Color.FromArgb(255, 142, 129, 101)
 
-        //            Case System.Windows.Forms.ToolStripColors.Themes.Green
-        //                System.Windows.Forms.ToolStripColors.Theme(False) = Themes.Green
+        //            Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.Green
+        //                Majorsilence.Forms.Ribbons.ToolStripColors.Theme(False) = Themes.Green
 
         //                'ForeColor
         //                clrBtn_FColorPressed_Selected = Color.FromArgb(0, 25, 56)
@@ -726,8 +729,8 @@ namespace System.Windows.Forms
         //                clrToolstripBtnGrad_Gold_Pressed = Color.FromArgb(255, 249, 144, 46)
         //                clrToolstripBtnBorder_Gold_Pressed = Color.FromArgb(255, 142, 129, 101)
 
-        //            Case System.Windows.Forms.ToolStripColors.Themes.Purple
-        //                System.Windows.Forms.ToolStripColors.Theme(False) = Themes.Purple
+        //            Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.Purple
+        //                Majorsilence.Forms.Ribbons.ToolStripColors.Theme(False) = Themes.Purple
 
         //                'ForeColor
         //                clrBtn_FColorPressed_Selected = Color.FromArgb(255, 63, 6, 120)
@@ -755,8 +758,8 @@ namespace System.Windows.Forms
         //                clrToolstripBtnGrad_Gold_Pressed = Color.FromArgb(255, 249, 144, 46)
         //                clrToolstripBtnBorder_Gold_Pressed = Color.FromArgb(255, 142, 129, 101)
 
-        //            Case System.Windows.Forms.ToolStripColors.Themes.JellyBelly
-        //                System.Windows.Forms.ToolStripColors.Theme(False) = Themes.JellyBelly
+        //            Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.JellyBelly
+        //                Majorsilence.Forms.Ribbons.ToolStripColors.Theme(False) = Themes.JellyBelly
 
         //                'ForeColor
         //                clrBtn_FColorPressed_Selected = Color.FromArgb(255, 235, 235, 235)
@@ -787,20 +790,20 @@ namespace System.Windows.Forms
         //    End If
 
         //    'Ribbon
-        //    Select Case System.Windows.Forms.ToolStripColors.Theme(False)
-        //        Case System.Windows.Forms.ToolStripColors.Themes.Black
+        //    Select Case Majorsilence.Forms.Ribbons.ToolStripColors.Theme(False)
+        //        Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.Black
         //            TryCast(oFormMagic.MainForm.rbnAmTrustManager.Renderer, RibbonProfessionalRenderer).ColorTable = New RibbonProfesionalRendererColorTableBlack
 
-        //        Case System.Windows.Forms.ToolStripColors.Themes.Blue
+        //        Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.Blue
         //            TryCast(oFormMagic.MainForm.rbnAmTrustManager.Renderer, RibbonProfessionalRenderer).ColorTable = New RibbonProfesionalRendererColorTable
 
-        //        Case System.Windows.Forms.ToolStripColors.Themes.Green
+        //        Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.Green
         //            TryCast(oFormMagic.MainForm.rbnAmTrustManager.Renderer, RibbonProfessionalRenderer).ColorTable = New RibbonProfesionalRendererColorTableGreen
 
-        //        Case System.Windows.Forms.ToolStripColors.Themes.Purple
+        //        Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.Purple
         //            TryCast(oFormMagic.MainForm.rbnAmTrustManager.Renderer, RibbonProfessionalRenderer).ColorTable = New RibbonProfesionalRendererColorTablePurple
 
-        //        Case System.Windows.Forms.ToolStripColors.Themes.JellyBelly
+        //        Case Majorsilence.Forms.Ribbons.ToolStripColors.Themes.JellyBelly
         //            TryCast(oFormMagic.MainForm.rbnAmTrustManager.Renderer, RibbonProfessionalRenderer).ColorTable = New RibbonProfesionalRendererColorTableJellyBelly
         //    End Select
 

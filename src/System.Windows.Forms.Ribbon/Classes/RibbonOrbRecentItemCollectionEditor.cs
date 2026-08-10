@@ -1,6 +1,8 @@
 using System.ComponentModel.Design;
+using Majorsilence.Forms.Design;
+using System;
 
-namespace System.Windows.Forms
+namespace Majorsilence.Forms.Ribbons
 {
     class RibbonOrbRecentItemCollectionEditor
         : CollectionEditor

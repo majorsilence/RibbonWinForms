@@ -1,4 +1,4 @@
-﻿
+
 
 // Added on 13 Jan 2013
 // Used to handle ribbon theme coloring
@@ -7,7 +7,9 @@
 // Therefore the name of this enum "RibbonColorPart" has the potential 
 // to be changed to a more common or generic name in future - by adriancs (21 Aug 2013)
 
-namespace System.Windows.Forms
+using System;
+
+namespace Majorsilence.Forms.Ribbons
 {
     public enum RibbonColorPart
     {

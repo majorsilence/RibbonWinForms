@@ -5,13 +5,13 @@ using System.Runtime.InteropServices;
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
 #if !NetCore
-[assembly: AssemblyTitle("System.Windows.Forms.Ribbon")]
+[assembly: AssemblyTitle("Majorsilence.Forms.Ribbon")]
 #endif
 [assembly: AssemblyDescription("Ribbon Control for .NET WinForms")]
 #if !NetCore
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("https://github.com/RibbonWinForms/RibbonWinForms")]
-[assembly: AssemblyProduct("System.Windows.Forms.Ribbon")]
+[assembly: AssemblyProduct("Majorsilence.Forms.Ribbon")]
 [assembly: AssemblyCopyright("https://github.com/RibbonWinForms/RibbonWinForms")]
 #endif
 [assembly: AssemblyTrademark("https://github.com/RibbonWinForms/RibbonWinForms")]

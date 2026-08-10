@@ -1,5 +1,5 @@
-﻿using System.ComponentModel;
-using System.Windows.Forms;
+using System.ComponentModel;
+using Majorsilence.Forms;
 
 namespace RibbonDemo2
 {
@@ -31,13 +31,13 @@ namespace RibbonDemo2
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
+            this.label1 = new Majorsilence.Forms.Label();
             this.SuspendLayout();
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label1.Font = new Majorsilence.Forms.Drawing.Font("Microsoft Sans Serif", 15F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label1.Location = new System.Drawing.Point(59, 96);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(140, 75);
@@ -47,7 +47,7 @@ namespace RibbonDemo2
             // frmForm2
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.MediumSlateBlue;
             this.ClientSize = new System.Drawing.Size(284, 261);
             this.Controls.Add(this.label1);

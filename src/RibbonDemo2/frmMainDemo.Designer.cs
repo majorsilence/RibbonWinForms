@@ -1,5 +1,8 @@
-﻿using System.ComponentModel;
-using System.Windows.Forms;
+using System.ComponentModel;
+using Majorsilence.Forms.Ribbons;
+using Ribbon = Majorsilence.Forms.Ribbons.Ribbon;
+using Theme = Majorsilence.Forms.Ribbons.Theme;
+using Majorsilence.Forms;
 
 namespace RibbonDemo2
 {
@@ -31,50 +34,50 @@ namespace RibbonDemo2
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMainDemo));
-            this.ribbon1 = new System.Windows.Forms.Ribbon();
-            this.ribbonContext1 = new System.Windows.Forms.RibbonContext();
-            this.ribbonOrbMenuItem9 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbMenuItem10 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbMenuItem11 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbMenuItem12 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonButton15 = new System.Windows.Forms.RibbonButton();
-            this.ribbonButton16 = new System.Windows.Forms.RibbonButton();
-            this.ribbonButton17 = new System.Windows.Forms.RibbonButton();
-            this.ribbonSeparator2 = new System.Windows.Forms.RibbonSeparator();
-            this.ribbonButton18 = new System.Windows.Forms.RibbonButton();
-            this.ribbonButton19 = new System.Windows.Forms.RibbonButton();
-            this.ribbonTab1 = new System.Windows.Forms.RibbonTab();
-            this.ribbonPanel3 = new System.Windows.Forms.RibbonPanel();
-            this.btForm1 = new System.Windows.Forms.RibbonButton();
-            this.btForm2 = new System.Windows.Forms.RibbonButton();
-            this.btForm3 = new System.Windows.Forms.RibbonButton();
-            this.ribbonPanel_OrbStyle = new System.Windows.Forms.RibbonPanel();
-            this.ribbonPanel_Theme = new System.Windows.Forms.RibbonPanel();
-            this.ribbonTab2 = new System.Windows.Forms.RibbonTab();
-            this.ribbonOrbMenuItem1 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbMenuItem2 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbMenuItem3 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbMenuItem4 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbMenuItem5 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbMenuItem6 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonSeparator1 = new System.Windows.Forms.RibbonSeparator();
-            this.ribbonOrbMenuItem7 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbMenuItem8 = new System.Windows.Forms.RibbonOrbMenuItem();
-            this.ribbonOrbRecentItem1 = new System.Windows.Forms.RibbonOrbRecentItem();
-            this.ribbonOrbRecentItem2 = new System.Windows.Forms.RibbonOrbRecentItem();
-            this.ribbonOrbRecentItem3 = new System.Windows.Forms.RibbonOrbRecentItem();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.ribbonButton1 = new System.Windows.Forms.RibbonButton();
-            this.ribbonButton2 = new System.Windows.Forms.RibbonButton();
-            this.ribbonButton3 = new System.Windows.Forms.RibbonButton();
+            Majorsilence.Forms.ComponentResourceManager resources = new Majorsilence.Forms.ComponentResourceManager(typeof(frmMainDemo));
+            this.ribbon1 = new Majorsilence.Forms.Ribbons.Ribbon();
+            this.ribbonContext1 = new Majorsilence.Forms.Ribbons.RibbonContext();
+            this.ribbonOrbMenuItem9 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbMenuItem10 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbMenuItem11 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbMenuItem12 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonButton15 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.ribbonButton16 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.ribbonButton17 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.ribbonSeparator2 = new Majorsilence.Forms.Ribbons.RibbonSeparator();
+            this.ribbonButton18 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.ribbonButton19 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.ribbonTab1 = new Majorsilence.Forms.Ribbons.RibbonTab();
+            this.ribbonPanel3 = new Majorsilence.Forms.Ribbons.RibbonPanel();
+            this.btForm1 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.btForm2 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.btForm3 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.ribbonPanel_OrbStyle = new Majorsilence.Forms.Ribbons.RibbonPanel();
+            this.ribbonPanel_Theme = new Majorsilence.Forms.Ribbons.RibbonPanel();
+            this.ribbonTab2 = new Majorsilence.Forms.Ribbons.RibbonTab();
+            this.ribbonOrbMenuItem1 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbMenuItem2 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbMenuItem3 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbMenuItem4 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbMenuItem5 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbMenuItem6 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonSeparator1 = new Majorsilence.Forms.Ribbons.RibbonSeparator();
+            this.ribbonOrbMenuItem7 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbMenuItem8 = new Majorsilence.Forms.Ribbons.RibbonOrbMenuItem();
+            this.ribbonOrbRecentItem1 = new Majorsilence.Forms.Ribbons.RibbonOrbRecentItem();
+            this.ribbonOrbRecentItem2 = new Majorsilence.Forms.Ribbons.RibbonOrbRecentItem();
+            this.ribbonOrbRecentItem3 = new Majorsilence.Forms.Ribbons.RibbonOrbRecentItem();
+            this.panel1 = new Majorsilence.Forms.Panel();
+            this.ribbonButton1 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.ribbonButton2 = new Majorsilence.Forms.Ribbons.RibbonButton();
+            this.ribbonButton3 = new Majorsilence.Forms.Ribbons.RibbonButton();
             this.SuspendLayout();
             // 
             // ribbon1
             // 
             this.ribbon1.Contexts.Add(this.ribbonContext1);
             this.ribbon1.ContextSpace = 18;
-            this.ribbon1.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.ribbon1.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F);
             this.ribbon1.Location = new System.Drawing.Point(0, 0);
             this.ribbon1.Minimized = false;
             this.ribbon1.Name = "ribbon1";
@@ -97,7 +100,7 @@ namespace RibbonDemo2
             this.ribbon1.OrbDropDown.OptionItems.Add(this.ribbonButton19);
             this.ribbon1.OrbDropDown.Size = new System.Drawing.Size(527, 248);
             this.ribbon1.OrbDropDown.TabIndex = 0;
-            this.ribbon1.OrbStyle = System.Windows.Forms.RibbonOrbStyle.Office_2010;
+            this.ribbon1.OrbStyle = Majorsilence.Forms.Ribbons.RibbonOrbStyle.Office_2010;
             this.ribbon1.OrbText = "File";
             // 
             // 
@@ -105,14 +108,14 @@ namespace RibbonDemo2
             this.ribbon1.QuickAccessToolbar.Items.Add(this.ribbonButton1);
             this.ribbon1.QuickAccessToolbar.Items.Add(this.ribbonButton2);
             this.ribbon1.QuickAccessToolbar.Items.Add(this.ribbonButton3);
-            this.ribbon1.RibbonTabFont = new System.Drawing.Font("Trebuchet MS", 9F);
+            this.ribbon1.RibbonTabFont = new Majorsilence.Forms.Drawing.Font("Trebuchet MS", 9F);
             this.ribbon1.Size = new System.Drawing.Size(944, 162);
             this.ribbon1.TabIndex = 0;
             this.ribbon1.Tabs.Add(this.ribbonTab1);
             this.ribbon1.Tabs.Add(this.ribbonTab2);
             this.ribbon1.TabSpacing = 3;
             this.ribbon1.Text = "ribbon1";
-            this.ribbon1.ThemeColor = System.Windows.Forms.RibbonTheme.Blue_2010;
+            this.ribbon1.ThemeColor = Majorsilence.Forms.Ribbons.RibbonTheme.Blue_2010;
             this.ribbon1.OrbStyleChanged += new System.EventHandler(this.Ribbon1_OrbStyleChanged);
             // 
             // ribbonContext1
@@ -123,38 +126,38 @@ namespace RibbonDemo2
             // 
             // ribbonOrbMenuItem9
             // 
-            this.ribbonOrbMenuItem9.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem9.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem9.Image")));
-            this.ribbonOrbMenuItem9.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem9.LargeImage")));
+            this.ribbonOrbMenuItem9.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem9.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem9.Image")));
+            this.ribbonOrbMenuItem9.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem9.LargeImage")));
             this.ribbonOrbMenuItem9.Name = "ribbonOrbMenuItem9";
-            this.ribbonOrbMenuItem9.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem9.SmallImage")));
+            this.ribbonOrbMenuItem9.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem9.SmallImage")));
             this.ribbonOrbMenuItem9.Text = "ribbonOrbMenuItem9";
             // 
             // ribbonOrbMenuItem10
             // 
-            this.ribbonOrbMenuItem10.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem10.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem10.Image")));
-            this.ribbonOrbMenuItem10.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem10.LargeImage")));
+            this.ribbonOrbMenuItem10.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem10.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem10.Image")));
+            this.ribbonOrbMenuItem10.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem10.LargeImage")));
             this.ribbonOrbMenuItem10.Name = "ribbonOrbMenuItem10";
-            this.ribbonOrbMenuItem10.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem10.SmallImage")));
+            this.ribbonOrbMenuItem10.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem10.SmallImage")));
             this.ribbonOrbMenuItem10.Text = "ribbonOrbMenuItem10";
             // 
             // ribbonOrbMenuItem11
             // 
-            this.ribbonOrbMenuItem11.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem11.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem11.Image")));
-            this.ribbonOrbMenuItem11.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem11.LargeImage")));
+            this.ribbonOrbMenuItem11.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem11.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem11.Image")));
+            this.ribbonOrbMenuItem11.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem11.LargeImage")));
             this.ribbonOrbMenuItem11.Name = "ribbonOrbMenuItem11";
-            this.ribbonOrbMenuItem11.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem11.SmallImage")));
+            this.ribbonOrbMenuItem11.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem11.SmallImage")));
             this.ribbonOrbMenuItem11.Text = "ribbonOrbMenuItem11";
             // 
             // ribbonOrbMenuItem12
             // 
-            this.ribbonOrbMenuItem12.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem12.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem12.Image")));
-            this.ribbonOrbMenuItem12.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem12.LargeImage")));
+            this.ribbonOrbMenuItem12.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem12.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem12.Image")));
+            this.ribbonOrbMenuItem12.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem12.LargeImage")));
             this.ribbonOrbMenuItem12.Name = "ribbonOrbMenuItem12";
-            this.ribbonOrbMenuItem12.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem12.SmallImage")));
+            this.ribbonOrbMenuItem12.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem12.SmallImage")));
             this.ribbonOrbMenuItem12.Text = "ribbonOrbMenuItem12";
             // 
             // ribbonButton15
@@ -162,7 +165,7 @@ namespace RibbonDemo2
             this.ribbonButton15.Image = global::RibbonDemo2.Properties.Resources.save32;
             this.ribbonButton15.LargeImage = global::RibbonDemo2.Properties.Resources.save32;
             this.ribbonButton15.Name = "ribbonButton15";
-            this.ribbonButton15.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonButton15.SmallImage")));
+            this.ribbonButton15.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton15.SmallImage")));
             this.ribbonButton15.Text = "Save";
             // 
             // ribbonButton16
@@ -170,7 +173,7 @@ namespace RibbonDemo2
             this.ribbonButton16.Image = global::RibbonDemo2.Properties.Resources.newdocument32;
             this.ribbonButton16.LargeImage = global::RibbonDemo2.Properties.Resources.newdocument32;
             this.ribbonButton16.Name = "ribbonButton16";
-            this.ribbonButton16.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonButton16.SmallImage")));
+            this.ribbonButton16.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton16.SmallImage")));
             this.ribbonButton16.Text = "New";
             // 
             // ribbonButton17
@@ -178,7 +181,7 @@ namespace RibbonDemo2
             this.ribbonButton17.Image = global::RibbonDemo2.Properties.Resources.open32;
             this.ribbonButton17.LargeImage = global::RibbonDemo2.Properties.Resources.open32;
             this.ribbonButton17.Name = "ribbonButton17";
-            this.ribbonButton17.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonButton17.SmallImage")));
+            this.ribbonButton17.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton17.SmallImage")));
             this.ribbonButton17.Text = "Open";
             // 
             // ribbonSeparator2
@@ -190,7 +193,7 @@ namespace RibbonDemo2
             this.ribbonButton18.Image = global::RibbonDemo2.Properties.Resources.print32;
             this.ribbonButton18.LargeImage = global::RibbonDemo2.Properties.Resources.print32;
             this.ribbonButton18.Name = "ribbonButton18";
-            this.ribbonButton18.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonButton18.SmallImage")));
+            this.ribbonButton18.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton18.SmallImage")));
             this.ribbonButton18.Text = "Print";
             // 
             // ribbonButton19
@@ -198,7 +201,7 @@ namespace RibbonDemo2
             this.ribbonButton19.Image = global::RibbonDemo2.Properties.Resources.close32;
             this.ribbonButton19.LargeImage = global::RibbonDemo2.Properties.Resources.close32;
             this.ribbonButton19.Name = "ribbonButton19";
-            this.ribbonButton19.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonButton19.SmallImage")));
+            this.ribbonButton19.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton19.SmallImage")));
             this.ribbonButton19.Text = "Close";
             // 
             // ribbonTab1
@@ -223,7 +226,7 @@ namespace RibbonDemo2
             this.btForm1.Image = global::RibbonDemo2.Properties.Resources.newdocument32;
             this.btForm1.LargeImage = global::RibbonDemo2.Properties.Resources.newdocument32;
             this.btForm1.Name = "btForm1";
-            this.btForm1.SmallImage = ((System.Drawing.Image)(resources.GetObject("btForm1.SmallImage")));
+            this.btForm1.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("btForm1.SmallImage")));
             this.btForm1.Text = "Form1";
             this.btForm1.Click += new System.EventHandler(this.btForm1_Click);
             // 
@@ -232,7 +235,7 @@ namespace RibbonDemo2
             this.btForm2.Image = global::RibbonDemo2.Properties.Resources.printpreview32;
             this.btForm2.LargeImage = global::RibbonDemo2.Properties.Resources.printpreview32;
             this.btForm2.Name = "btForm2";
-            this.btForm2.SmallImage = ((System.Drawing.Image)(resources.GetObject("btForm2.SmallImage")));
+            this.btForm2.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("btForm2.SmallImage")));
             this.btForm2.Text = "Form2";
             this.btForm2.Click += new System.EventHandler(this.btForm2_Click);
             // 
@@ -241,7 +244,7 @@ namespace RibbonDemo2
             this.btForm3.Image = global::RibbonDemo2.Properties.Resources.worddocument32;
             this.btForm3.LargeImage = global::RibbonDemo2.Properties.Resources.worddocument32;
             this.btForm3.Name = "btForm3";
-            this.btForm3.SmallImage = ((System.Drawing.Image)(resources.GetObject("btForm3.SmallImage")));
+            this.btForm3.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("btForm3.SmallImage")));
             this.btForm3.Text = "Form3";
             this.btForm3.Click += new System.EventHandler(this.btForm3_Click);
             // 
@@ -262,56 +265,56 @@ namespace RibbonDemo2
             // 
             // ribbonOrbMenuItem1
             // 
-            this.ribbonOrbMenuItem1.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem1.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem1.Image")));
-            this.ribbonOrbMenuItem1.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem1.LargeImage")));
+            this.ribbonOrbMenuItem1.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem1.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem1.Image")));
+            this.ribbonOrbMenuItem1.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem1.LargeImage")));
             this.ribbonOrbMenuItem1.Name = "ribbonOrbMenuItem1";
-            this.ribbonOrbMenuItem1.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem1.SmallImage")));
+            this.ribbonOrbMenuItem1.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem1.SmallImage")));
             this.ribbonOrbMenuItem1.Text = "ribbonOrbMenuItem1";
             // 
             // ribbonOrbMenuItem2
             // 
-            this.ribbonOrbMenuItem2.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem2.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem2.Image")));
-            this.ribbonOrbMenuItem2.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem2.LargeImage")));
+            this.ribbonOrbMenuItem2.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem2.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem2.Image")));
+            this.ribbonOrbMenuItem2.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem2.LargeImage")));
             this.ribbonOrbMenuItem2.Name = "ribbonOrbMenuItem2";
-            this.ribbonOrbMenuItem2.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem2.SmallImage")));
+            this.ribbonOrbMenuItem2.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem2.SmallImage")));
             this.ribbonOrbMenuItem2.Text = "ribbonOrbMenuItem2";
             // 
             // ribbonOrbMenuItem3
             // 
-            this.ribbonOrbMenuItem3.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem3.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem3.Image")));
-            this.ribbonOrbMenuItem3.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem3.LargeImage")));
+            this.ribbonOrbMenuItem3.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem3.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem3.Image")));
+            this.ribbonOrbMenuItem3.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem3.LargeImage")));
             this.ribbonOrbMenuItem3.Name = "ribbonOrbMenuItem3";
-            this.ribbonOrbMenuItem3.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem3.SmallImage")));
+            this.ribbonOrbMenuItem3.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem3.SmallImage")));
             this.ribbonOrbMenuItem3.Text = "ribbonOrbMenuItem3";
             // 
             // ribbonOrbMenuItem4
             // 
-            this.ribbonOrbMenuItem4.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem4.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem4.Image")));
-            this.ribbonOrbMenuItem4.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem4.LargeImage")));
+            this.ribbonOrbMenuItem4.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem4.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem4.Image")));
+            this.ribbonOrbMenuItem4.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem4.LargeImage")));
             this.ribbonOrbMenuItem4.Name = "ribbonOrbMenuItem4";
-            this.ribbonOrbMenuItem4.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem4.SmallImage")));
+            this.ribbonOrbMenuItem4.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem4.SmallImage")));
             this.ribbonOrbMenuItem4.Text = "ribbonOrbMenuItem4";
             // 
             // ribbonOrbMenuItem5
             // 
-            this.ribbonOrbMenuItem5.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem5.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem5.Image")));
-            this.ribbonOrbMenuItem5.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem5.LargeImage")));
+            this.ribbonOrbMenuItem5.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem5.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem5.Image")));
+            this.ribbonOrbMenuItem5.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem5.LargeImage")));
             this.ribbonOrbMenuItem5.Name = "ribbonOrbMenuItem5";
-            this.ribbonOrbMenuItem5.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem5.SmallImage")));
+            this.ribbonOrbMenuItem5.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem5.SmallImage")));
             this.ribbonOrbMenuItem5.Text = "ribbonOrbMenuItem5";
             // 
             // ribbonOrbMenuItem6
             // 
-            this.ribbonOrbMenuItem6.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem6.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem6.Image")));
-            this.ribbonOrbMenuItem6.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem6.LargeImage")));
+            this.ribbonOrbMenuItem6.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem6.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem6.Image")));
+            this.ribbonOrbMenuItem6.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem6.LargeImage")));
             this.ribbonOrbMenuItem6.Name = "ribbonOrbMenuItem6";
-            this.ribbonOrbMenuItem6.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem6.SmallImage")));
+            this.ribbonOrbMenuItem6.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem6.SmallImage")));
             this.ribbonOrbMenuItem6.Text = "ribbonOrbMenuItem6";
             // 
             // ribbonSeparator1
@@ -320,49 +323,49 @@ namespace RibbonDemo2
             // 
             // ribbonOrbMenuItem7
             // 
-            this.ribbonOrbMenuItem7.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem7.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem7.Image")));
-            this.ribbonOrbMenuItem7.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem7.LargeImage")));
+            this.ribbonOrbMenuItem7.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem7.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem7.Image")));
+            this.ribbonOrbMenuItem7.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem7.LargeImage")));
             this.ribbonOrbMenuItem7.Name = "ribbonOrbMenuItem7";
-            this.ribbonOrbMenuItem7.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem7.SmallImage")));
+            this.ribbonOrbMenuItem7.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem7.SmallImage")));
             this.ribbonOrbMenuItem7.Text = "ribbonOrbMenuItem7";
             // 
             // ribbonOrbMenuItem8
             // 
-            this.ribbonOrbMenuItem8.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Left;
-            this.ribbonOrbMenuItem8.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem8.Image")));
-            this.ribbonOrbMenuItem8.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem8.LargeImage")));
+            this.ribbonOrbMenuItem8.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Left;
+            this.ribbonOrbMenuItem8.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem8.Image")));
+            this.ribbonOrbMenuItem8.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem8.LargeImage")));
             this.ribbonOrbMenuItem8.Name = "ribbonOrbMenuItem8";
-            this.ribbonOrbMenuItem8.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem8.SmallImage")));
+            this.ribbonOrbMenuItem8.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbMenuItem8.SmallImage")));
             this.ribbonOrbMenuItem8.Text = "ribbonOrbMenuItem8";
             // 
             // ribbonOrbRecentItem1
             // 
-            this.ribbonOrbRecentItem1.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem1.Image")));
-            this.ribbonOrbRecentItem1.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem1.LargeImage")));
+            this.ribbonOrbRecentItem1.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem1.Image")));
+            this.ribbonOrbRecentItem1.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem1.LargeImage")));
             this.ribbonOrbRecentItem1.Name = "ribbonOrbRecentItem1";
-            this.ribbonOrbRecentItem1.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem1.SmallImage")));
+            this.ribbonOrbRecentItem1.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem1.SmallImage")));
             this.ribbonOrbRecentItem1.Text = "ribbonOrbRecentItem1";
             // 
             // ribbonOrbRecentItem2
             // 
-            this.ribbonOrbRecentItem2.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem2.Image")));
-            this.ribbonOrbRecentItem2.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem2.LargeImage")));
+            this.ribbonOrbRecentItem2.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem2.Image")));
+            this.ribbonOrbRecentItem2.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem2.LargeImage")));
             this.ribbonOrbRecentItem2.Name = "ribbonOrbRecentItem2";
-            this.ribbonOrbRecentItem2.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem2.SmallImage")));
+            this.ribbonOrbRecentItem2.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem2.SmallImage")));
             this.ribbonOrbRecentItem2.Text = "ribbonOrbRecentItem2";
             // 
             // ribbonOrbRecentItem3
             // 
-            this.ribbonOrbRecentItem3.Image = ((System.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem3.Image")));
-            this.ribbonOrbRecentItem3.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem3.LargeImage")));
+            this.ribbonOrbRecentItem3.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem3.Image")));
+            this.ribbonOrbRecentItem3.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem3.LargeImage")));
             this.ribbonOrbRecentItem3.Name = "ribbonOrbRecentItem3";
-            this.ribbonOrbRecentItem3.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem3.SmallImage")));
+            this.ribbonOrbRecentItem3.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonOrbRecentItem3.SmallImage")));
             this.ribbonOrbRecentItem3.Text = "ribbonOrbRecentItem3";
             // 
             // panel1
             // 
-            this.panel1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel1.Dock = Majorsilence.Forms.DockStyle.Fill;
             this.panel1.Location = new System.Drawing.Point(0, 162);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(944, 264);
@@ -370,27 +373,27 @@ namespace RibbonDemo2
             // 
             // ribbonButton1
             // 
-            this.ribbonButton1.Image = ((System.Drawing.Image)(resources.GetObject("ribbonButton1.Image")));
-            this.ribbonButton1.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonButton1.LargeImage")));
-            this.ribbonButton1.MaxSizeMode = System.Windows.Forms.RibbonElementSizeMode.Compact;
+            this.ribbonButton1.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton1.Image")));
+            this.ribbonButton1.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton1.LargeImage")));
+            this.ribbonButton1.MaxSizeMode = Majorsilence.Forms.Ribbons.RibbonElementSizeMode.Compact;
             this.ribbonButton1.Name = "ribbonButton1";
             this.ribbonButton1.SmallImage = global::RibbonDemo2.Properties.Resources.bold16;
             this.ribbonButton1.Text = "ribbonButton1";
             // 
             // ribbonButton2
             // 
-            this.ribbonButton2.Image = ((System.Drawing.Image)(resources.GetObject("ribbonButton2.Image")));
-            this.ribbonButton2.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonButton2.LargeImage")));
-            this.ribbonButton2.MaxSizeMode = System.Windows.Forms.RibbonElementSizeMode.Compact;
+            this.ribbonButton2.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton2.Image")));
+            this.ribbonButton2.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton2.LargeImage")));
+            this.ribbonButton2.MaxSizeMode = Majorsilence.Forms.Ribbons.RibbonElementSizeMode.Compact;
             this.ribbonButton2.Name = "ribbonButton2";
             this.ribbonButton2.SmallImage = global::RibbonDemo2.Properties.Resources.casing16;
             this.ribbonButton2.Text = "ribbonButton2";
             // 
             // ribbonButton3
             // 
-            this.ribbonButton3.Image = ((System.Drawing.Image)(resources.GetObject("ribbonButton3.Image")));
-            this.ribbonButton3.LargeImage = ((System.Drawing.Image)(resources.GetObject("ribbonButton3.LargeImage")));
-            this.ribbonButton3.MaxSizeMode = System.Windows.Forms.RibbonElementSizeMode.Compact;
+            this.ribbonButton3.Image = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton3.Image")));
+            this.ribbonButton3.LargeImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton3.LargeImage")));
+            this.ribbonButton3.MaxSizeMode = Majorsilence.Forms.Ribbons.RibbonElementSizeMode.Compact;
             this.ribbonButton3.Name = "ribbonButton3";
             this.ribbonButton3.SmallImage = global::RibbonDemo2.Properties.Resources.copy16;
             this.ribbonButton3.Text = "ribbonButton3";
@@ -398,14 +401,14 @@ namespace RibbonDemo2
             // frmMainDemo
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(944, 426);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.ribbon1);
             this.KeyPreview = true;
             this.Name = "frmMainDemo";
             this.Text = "frmMainDemo";
-            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.WindowState = Majorsilence.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.frmMainDemo_Load);
             this.ResumeLayout(false);
 
