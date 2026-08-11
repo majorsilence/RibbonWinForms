@@ -91,7 +91,10 @@ namespace Majorsilence.Forms.Ribbons
                 ToolStripControlHost host = new ToolStripControlHost(this);
                 WrappedDropDown = new RibbonWrappedDropDown
                 {
-                    AutoClose = RibbonDesigner.Current != null
+                    // On Windows the Ribbon's global mouse/keyboard hooks drive dismissal, so
+                    // AutoClose stays off and the popup is closed explicitly. Those hooks cannot be
+                    // installed off Windows, so there the drop-down has to close itself.
+                    AutoClose = RibbonDesigner.Current != null || !WinApi.IsWindows
                 };
                 WrappedDropDown.Items.Add(host);
 

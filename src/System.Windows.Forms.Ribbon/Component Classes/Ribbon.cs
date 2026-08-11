@@ -684,7 +684,7 @@ namespace Majorsilence.Forms.Ribbons
                     actual = RibbonWindowMode.NonClientAreaCustomDrawn;
                 }
 
-                if (FormHelper == null || (value == RibbonWindowMode.NonClientAreaCustomDrawn && Environment.OSVersion.Platform != PlatformID.Win32NT))
+                if (FormHelper == null || (actual == RibbonWindowMode.NonClientAreaCustomDrawn && !WinApi.IsWindows))
                 {
                     actual = RibbonWindowMode.InsideWindow;
                 }
@@ -1501,6 +1501,16 @@ namespace Majorsilence.Forms.Ribbons
         /// </summary>
         private void SetUpHooks()
         {
+            // GlobalHook is a raw SetWindowsHookEx call into user32.dll, which does not exist off
+            // Windows, so constructing one there throws DllNotFoundException and takes the process
+            // down. Popups dismiss themselves via ToolStripDropDown.AutoClose instead - see
+            // RibbonPopup.Show. Mouse-wheel-over-popup and auto-collapsing a minimized ribbon on an
+            // outside click are the two behaviours that stay Windows-only.
+            if (!WinApi.IsWindows)
+            {
+                return;
+            }
+
             if (RibbonDesigner.Current == null)
             {
                 if (_mouseHook == null)

@@ -55,6 +55,7 @@ namespace Majorsilence.Forms.Ribbons
 
             Text = FromHex("#F1F1F1");
             RibbonBackground = FromHex("#2D2D30");
+            FormCaptionText = FromHex("#FFFFFF");
             TabBorder = FromHex("#252526");
             TabSelectedBorder = FromHex("#B1B5BA");
             TabNorth = FromHex("#2D2D30");
@@ -164,23 +165,24 @@ namespace Majorsilence.Forms.Ribbons
             OrbButton_2013 = FromHex("#0072C6");
             OrbButtonSelected_2013 = FromHex("#2A8AD4");
             OrbButtonPressed_2013 = FromHex("#2A8AD4");
-            TabText_2013 = FromHex("#0072C6");
-            TabTextSelected_2013 = FromHex("#444444");
-            PanelBorder_2013 = FromHex("#15428B");
-            RibbonBackground_2013 = FromHex("#FFFFFF");
-            TabCompleteBackground_2013 = FromHex("#FFFFFF");
-            TabNormalBackground_2013 = FromHex("#FFFFFF");
-            TabActiveBackbround_2013 = FromHex("#FFFFFF");
-            TabBorder_2013 = FromHex("#D4D4D4");
-            TabCompleteBorder_2013 = FromHex("#D4D4D4");
-            TabActiveBorder_2013 = FromHex("#D4D4D4");
+            TabText_2013 = FromHex("#FFFFFF");
+            TabTextSelected_2013 = FromHex("#D0D0D0");
+            PanelBorder_2013 = FromHex("#3F3F46");
+            RibbonBackground_2013 = FromHex("#2D2D30");
+            TabCompleteBackground_2013 = FromHex("#3F3F46");
+            TabNormalBackground_2013 = FromHex("#2D2D30");
+            TabActiveBackbround_2013 = FromHex("#3F3F46");
+            TabBorder_2013 = FromHex("#3F3F46");
+            TabCompleteBorder_2013 = FromHex("#3F3F46");
+            TabActiveBorder_2013 = FromHex("#3F3F46");
             OrbButtonText_2013 = FromHex("#FFFFFF");
-            PanelText_2013 = FromHex("#666666");
-            RibbonItemText_2013 = FromHex("#444444");
+            PanelText_2013 = FromHex("#D0D0D0");
+            RibbonItemText_2013 = FromHex("#F0F0F0");
             ToolTipText_2013 = FromHex("#262626");
+            // Pressed/Selected sit on the light Button*_2013 highlights above, so they stay dark.
             ToolStripItemTextPressed_2013 = FromHex("#444444");
             ToolStripItemTextSelected_2013 = FromHex("#444444");
-            ToolStripItemText_2013 = FromHex("#444444");
+            ToolStripItemText_2013 = FromHex("#F0F0F0");
 
             #endregion
         }

@@ -23,7 +23,7 @@ namespace RibbonDemo
            {
               cmbColor.Items.Add(value);
            }
-           cmbColor.SelectedIndex = cmbOrbStyle.Items.Count - 1;
+           cmbColor.SelectedIndex = cmbColor.Items.Count - 1;
         }
 
         private void btBlackForm_Click(object sender, EventArgs e)

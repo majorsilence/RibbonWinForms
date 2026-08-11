@@ -59,12 +59,16 @@ namespace Majorsilence.Forms.Ribbons
             Arrow = FromHex("#7C7C7C");
             ArrowLight = FromHex("#EAF2F9");
             ArrowDisabled = FromHex("#7C7C7C");
-            Text = FromHex("#000000");
+            // Light, because Text paints captions and panel labels onto the dark RibbonBackground.
+            // The light text boxes get their own dark colour via TextBoxText.
+            Text = FromHex("#FFFFFF");
+            TextBoxText = FromHex("#000000");
 
             //###################################################################################
             //Main backGround for the Ribbon.
             //###################################################################################
             RibbonBackground = FromHex("#535353");//For Theme change this
+            FormCaptionText = FromHex("#FFFFFF");
 
             //###################################################################################
             //Tab backGround for the Ribbon.
@@ -178,6 +182,17 @@ namespace Majorsilence.Forms.Ribbons
 
             TextBoxUnselectedBg = FromHex("#E8E8E8");
             TextBoxBorder = FromHex("#898989");
+            // Matches TextBoxBorder, which is what the disabled box was drawn with before
+            // DrawTextBoxDisabled was changed to read the TextBoxDisabled* fields.
+            TextBoxDisabledBorder = FromHex("#898989");
+            // Office_2013 runs a dark ribbon body, so the text boxes go dark to match the light
+            // RibbonItemText_2013 that paints their content. Office_2007 keeps the light pair above.
+            TextBoxUnselectedBg_2013 = FromHex("#2B2B2B");
+            TextBoxBorder_2013 = FromHex("#5A5A5A");
+            TextBoxSelectedBg_2013 = FromHex("#3B3B3B");
+            TextBoxSelectedBorder_2013 = FromHex("#7A7A7A");
+            TextBoxDisabledBg_2013 = FromHex("#333333");
+            TextBoxDisabledBorder_2013 = FromHex("#4A4A4A");
 
             ToolStripItemTextPressed = FromHex("#262626");
             ToolStripItemTextSelected = FromHex("#262626");
@@ -196,23 +211,23 @@ namespace Majorsilence.Forms.Ribbons
             OrbButtonSelected_2013 = FromHex("#2A8AD4");
             OrbButtonPressed_2013 = FromHex("#2A8AD4");
 
-            TabText_2013 = FromHex("#0072C6");
-            TabTextSelected_2013 = FromHex("#262626");
-            PanelBorder_2013 = FromHex("#15428B");
+            TabText_2013 = FromHex("#FFFFFF");
+            TabTextSelected_2013 = FromHex("#D0D0D0");
+            PanelBorder_2013 = FromHex("#5A5A5A");
 
-            RibbonBackground_2013 = FromHex("#DEDEDE");
-            TabCompleteBackground_2013 = FromHex("#F3F3F3");
-            TabNormalBackground_2013 = FromHex("#DEDEDE");
-            TabActiveBackbround_2013 = FromHex("#F3F3F3");
+            RibbonBackground_2013 = FromHex("#3B3B3B");
+            TabCompleteBackground_2013 = FromHex("#535353");
+            TabNormalBackground_2013 = FromHex("#3B3B3B");
+            TabActiveBackbround_2013 = FromHex("#535353");
 
-            TabBorder_2013 = FromHex("#ABABAB");
-            TabCompleteBorder_2013 = FromHex("#ABABAB");
+            TabBorder_2013 = FromHex("#5A5A5A");
+            TabCompleteBorder_2013 = FromHex("#5A5A5A");
 
-            TabActiveBorder_2013 = FromHex("#ABABAB");
+            TabActiveBorder_2013 = FromHex("#5A5A5A");
 
             OrbButtonText_2013 = FromHex("#FFFFFF");
-            PanelText_2013 = FromHex("#262626");
-            RibbonItemText_2013 = FromHex("#262626");
+            PanelText_2013 = FromHex("#D0D0D0");
+            RibbonItemText_2013 = FromHex("#F0F0F0");
             ToolTipText_2013 = FromHex("#262626");
 
             ToolStripItemTextPressed_2013 = FromHex("#262626");
