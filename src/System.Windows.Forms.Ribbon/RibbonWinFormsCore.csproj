@@ -31,7 +31,7 @@
     <Compile Remove="NativeMethods.cs" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Majorsilence.Forms" Version="26.0.30" />
-    <PackageReference Include="Majorsilence.Forms.Avalonia" Version="26.0.30" />
+    <PackageReference Include="Majorsilence.Forms" Version="26.0.32" />
+    <PackageReference Include="Majorsilence.Forms.Avalonia" Version="26.0.32" />
   </ItemGroup>
 </Project>
