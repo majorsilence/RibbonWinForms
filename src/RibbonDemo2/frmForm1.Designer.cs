@@ -1,5 +1,5 @@
-using System.ComponentModel;
-using Majorsilence.Forms;
+﻿using System.ComponentModel;
+using System.Windows.Forms;
 
 namespace RibbonDemo2
 {
@@ -31,14 +31,14 @@ namespace RibbonDemo2
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new Majorsilence.Forms.Label();
-            this.flowLayoutPanel1 = new Majorsilence.Forms.FlowLayoutPanel();
+            this.label1 = new System.Windows.Forms.Label();
+            this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             this.SuspendLayout();
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new Majorsilence.Forms.Drawing.Font("Microsoft Sans Serif", 15F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.label1.Location = new System.Drawing.Point(233, 58);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(135, 50);
@@ -48,8 +48,8 @@ namespace RibbonDemo2
             // flowLayoutPanel1
             // 
             this.flowLayoutPanel1.BackColor = System.Drawing.Color.Black;
-            this.flowLayoutPanel1.Dock = Majorsilence.Forms.DockStyle.Left;
-            this.flowLayoutPanel1.Font = new Majorsilence.Forms.Drawing.Font("Microsoft Sans Serif", 12F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.flowLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Left;
+            this.flowLayoutPanel1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.flowLayoutPanel1.Location = new System.Drawing.Point(0, 0);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
             this.flowLayoutPanel1.Size = new System.Drawing.Size(160, 261);
@@ -58,7 +58,7 @@ namespace RibbonDemo2
             // frmForm1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Silver;
             this.ClientSize = new System.Drawing.Size(595, 261);
             this.Controls.Add(this.flowLayoutPanel1);

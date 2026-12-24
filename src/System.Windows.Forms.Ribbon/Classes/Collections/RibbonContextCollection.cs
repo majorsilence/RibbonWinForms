@@ -10,10 +10,9 @@
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
 
-using Majorsilence.Forms.Ribbons.Collections;
-using System;
+using System.Windows.Forms.Classes.Collections;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// Represents a collection of RibbonTabContext

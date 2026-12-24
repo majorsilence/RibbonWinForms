@@ -1,9 +1,7 @@
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Design.Behavior;
-using System;
+using System.Windows.Forms.Design.Behavior;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonOrbAdornerGlyph
         : Glyph

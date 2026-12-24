@@ -11,46 +11,33 @@
 
 using System.Collections.Generic;
 using System.Drawing;
-using SystemColors = Majorsilence.Forms.SystemColors;
 using System.Globalization;
 using System.IO;
 using System.Text;
-using Majorsilence.Forms.Ribbons.RibbonHelpers;
+using System.Windows.Forms.RibbonHelpers;
 using System.Xml;
-using System;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonProfesionalRendererColorTable
     {
         #region Theme Information
 
-        // Empty rather than null: these are bound straight to text boxes (see the demo's
-        // ThemeBuilderForm) and Majorsilence.Forms.TextBox throws on a null Text where classic
-        // WinForms silently coerced it to "". Blue_2010 already initialised its own to "".
-        public string ThemeName { get; set; } = string.Empty;
+        public string ThemeName { get; set; }
 
-        public string ThemeAuthor { get; set; } = string.Empty;
+        public string ThemeAuthor { get; set; }
 
-        public string ThemeAuthorEmail { get; set; } = string.Empty;
+        public string ThemeAuthorEmail { get; set; }
 
-        public string ThemeAuthorWebsite { get; set; } = string.Empty;
+        public string ThemeAuthorWebsite { get; set; }
 
-        public string ThemeDateCreated { get; set; } = string.Empty;
+        public string ThemeDateCreated { get; set; }
 
         #endregion
 
         #region Pendent for black
 
         public Color FormBorder = FromHexStr("#3B5A82");
-
-        /// <summary>
-        /// Colour of the window title drawn on the custom-drawn caption bar. The caption bar has no
-        /// background of its own, so this must contrast with <see cref="RibbonBackground"/>. Dark
-        /// themes are expected to override it; the default matches the light themes' FormBorder,
-        /// which is what the caption text used before this had a colour of its own.
-        /// </summary>
-        public Color FormCaptionText = FromHexStr("#3B5A82");
 
         public Color OrbDropDownDarkBorder = Color.FromArgb(0x9b, 0xaf, 0xca);
         public Color OrbDropDownLightBorder = Color.FromArgb(0xff, 0xff, 0xff);
@@ -240,25 +227,6 @@ namespace Majorsilence.Forms.Ribbons
         public Color TextBoxDisabledBg = SystemColors.Control;
         public Color TextBoxDisabledBorder = FromHexStr("#ABC1DE");
 
-        // Office_2013 overrides for the fields above. Item text in 2013 mode comes from the single
-        // RibbonItemText_2013 token, which also paints captions directly on the ribbon body, so a
-        // dark theme needs its text boxes dark too or that one colour cannot suit both surfaces.
-        // Null means "no 2013-specific value" and the non-2013 field above is used, so themes that
-        // never set these keep their existing appearance in both orb styles.
-        // Text drawn inside a RibbonTextBox / RibbonComboBox / RibbonUpDown. Text and
-        // RibbonItemText_2013 also paint captions straight onto the ribbon body, so a theme whose
-        // body and text boxes have opposite brightness cannot use one colour for both. Null means
-        // "no text-box-specific value" and the shared token is used.
-        public Color? TextBoxText = null;
-        public Color? TextBoxText_2013 = null;
-
-        public Color? TextBoxUnselectedBg_2013 = null;
-        public Color? TextBoxBorder_2013 = null;
-        public Color? TextBoxSelectedBg_2013 = null;
-        public Color? TextBoxSelectedBorder_2013 = null;
-        public Color? TextBoxDisabledBg_2013 = null;
-        public Color? TextBoxDisabledBorder_2013 = null;
-
         public Color ToolTipContentNorth = Color.FromArgb(250, 252, 254);// SystemColors.MenuBar;// FromHex("#C8D9ED");
         public Color ToolTipContentSouth = Color.FromArgb(206, 220, 241);// SystemColors.MenuBar;// FromHex("#E7F2FF");
         public Color ToolTipDarkBorder = Color.DarkGray;// Color.FromArgb(51, FromHex("#15428B"));
@@ -287,18 +255,15 @@ namespace Majorsilence.Forms.Ribbons
         public Color TabTextSelected_2013 = FromHexStr("#444444");
         public Color PanelBorder_2013 = FromHexStr("#15428B");
 
-        // Blue-tinted chrome with a white active tab and content area, so the theme reads as blue
-        // in Office_2013 the way it already does in Office_2007 (#BED0E8) instead of rendering flat
-        // white. Content stays white to keep RibbonItemText_2013 at full contrast.
-        public Color RibbonBackground_2013 = FromHexStr("#D6E3F0");
+        public Color RibbonBackground_2013 = FromHexStr("#FFFFFF");
         public Color TabCompleteBackground_2013 = FromHexStr("#FFFFFF");
-        public Color TabNormalBackground_2013 = FromHexStr("#D6E3F0");
+        public Color TabNormalBackground_2013 = FromHexStr("#FFFFFF");
         public Color TabActiveBackbround_2013 = FromHexStr("#FFFFFF");
 
-        public Color TabBorder_2013 = FromHexStr("#A3BCD9");
-        public Color TabCompleteBorder_2013 = FromHexStr("#A3BCD9");
+        public Color TabBorder_2013 = FromHexStr("#D4D4D4");
+        public Color TabCompleteBorder_2013 = FromHexStr("#D4D4D4");
 
-        public Color TabActiveBorder_2013 = FromHexStr("#A3BCD9");
+        public Color TabActiveBorder_2013 = FromHexStr("#D4D4D4");
 
         public Color OrbButtonText_2013 = FromHexStr("#FFFFFF");
         public Color PanelText_2013 = FromHexStr("#666666");

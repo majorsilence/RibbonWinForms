@@ -1,7 +1,5 @@
-using System.ComponentModel;
-using Majorsilence.Forms.Ribbons;
-using Ribbon = Majorsilence.Forms.Ribbons.Ribbon;
-using Majorsilence.Forms;
+﻿using System.ComponentModel;
+using System.Windows.Forms;
 
 namespace RibbonDemo
 {
@@ -33,22 +31,22 @@ namespace RibbonDemo
         /// </summary>
         private void InitializeComponent()
         {
-           this.btMainForm = new Majorsilence.Forms.Button();
-           this.btTestForm = new Majorsilence.Forms.Button();
-           this.btHostForm = new Majorsilence.Forms.Button();
-           this.btBlackForm = new Majorsilence.Forms.Button();
-           this.btRightToLeft = new Majorsilence.Forms.Button();
-           this.btThemeBuilderForm = new Majorsilence.Forms.Button();
-           this.btnMDIForm = new Majorsilence.Forms.Button();
-           this.lblDescription = new Majorsilence.Forms.Label();
-           this.cmbOrbStyle = new Majorsilence.Forms.ComboBox();
-           this.cmbColor = new Majorsilence.Forms.ComboBox();
+           this.btMainForm = new System.Windows.Forms.Button();
+           this.btTestForm = new System.Windows.Forms.Button();
+           this.btHostForm = new System.Windows.Forms.Button();
+           this.btBlackForm = new System.Windows.Forms.Button();
+           this.btRightToLeft = new System.Windows.Forms.Button();
+           this.btThemeBuilderForm = new System.Windows.Forms.Button();
+           this.btnMDIForm = new System.Windows.Forms.Button();
+           this.lblDescription = new System.Windows.Forms.Label();
+           this.cmbOrbStyle = new System.Windows.Forms.ComboBox();
+           this.cmbColor = new System.Windows.Forms.ComboBox();
            this.SuspendLayout();
            // 
            // btMainForm
            // 
-           this.btMainForm.Anchor = ((Majorsilence.Forms.AnchorStyles)(((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left)
-                       | Majorsilence.Forms.AnchorStyles.Right)));
+           this.btMainForm.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                       | System.Windows.Forms.AnchorStyles.Right)));
            this.btMainForm.Location = new System.Drawing.Point(33, 77);
            this.btMainForm.Name = "btMainForm";
            this.btMainForm.Size = new System.Drawing.Size(213, 23);
@@ -59,8 +57,8 @@ namespace RibbonDemo
            // 
            // btTestForm
            // 
-           this.btTestForm.Anchor = ((Majorsilence.Forms.AnchorStyles)(((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left)
-                       | Majorsilence.Forms.AnchorStyles.Right)));
+           this.btTestForm.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                       | System.Windows.Forms.AnchorStyles.Right)));
            this.btTestForm.Location = new System.Drawing.Point(33, 135);
            this.btTestForm.Name = "btTestForm";
            this.btTestForm.Size = new System.Drawing.Size(213, 23);
@@ -71,8 +69,8 @@ namespace RibbonDemo
            // 
            // btHostForm
            // 
-           this.btHostForm.Anchor = ((Majorsilence.Forms.AnchorStyles)(((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left)
-                       | Majorsilence.Forms.AnchorStyles.Right)));
+           this.btHostForm.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                       | System.Windows.Forms.AnchorStyles.Right)));
            this.btHostForm.Location = new System.Drawing.Point(33, 164);
            this.btHostForm.Name = "btHostForm";
            this.btHostForm.Size = new System.Drawing.Size(213, 23);
@@ -83,8 +81,8 @@ namespace RibbonDemo
            // 
            // btBlackForm
            // 
-           this.btBlackForm.Anchor = ((Majorsilence.Forms.AnchorStyles)(((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left)
-                       | Majorsilence.Forms.AnchorStyles.Right)));
+           this.btBlackForm.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                       | System.Windows.Forms.AnchorStyles.Right)));
            this.btBlackForm.Location = new System.Drawing.Point(33, 234);
            this.btBlackForm.Name = "btBlackForm";
            this.btBlackForm.Size = new System.Drawing.Size(213, 23);
@@ -95,8 +93,8 @@ namespace RibbonDemo
            // 
            // btRightToLeft
            // 
-           this.btRightToLeft.Anchor = ((Majorsilence.Forms.AnchorStyles)(((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left)
-                       | Majorsilence.Forms.AnchorStyles.Right)));
+           this.btRightToLeft.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                       | System.Windows.Forms.AnchorStyles.Right)));
            this.btRightToLeft.Location = new System.Drawing.Point(33, 193);
            this.btRightToLeft.Name = "btRightToLeft";
            this.btRightToLeft.Size = new System.Drawing.Size(213, 23);
@@ -107,8 +105,8 @@ namespace RibbonDemo
            // 
            // btThemeBuilderForm
            // 
-           this.btThemeBuilderForm.Anchor = ((Majorsilence.Forms.AnchorStyles)(((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left)
-                       | Majorsilence.Forms.AnchorStyles.Right)));
+           this.btThemeBuilderForm.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                       | System.Windows.Forms.AnchorStyles.Right)));
            this.btThemeBuilderForm.Location = new System.Drawing.Point(33, 263);
            this.btThemeBuilderForm.Name = "btThemeBuilderForm";
            this.btThemeBuilderForm.Size = new System.Drawing.Size(213, 23);
@@ -119,8 +117,8 @@ namespace RibbonDemo
            // 
            // btnMDIForm
            // 
-           this.btnMDIForm.Anchor = ((Majorsilence.Forms.AnchorStyles)(((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left)
-                       | Majorsilence.Forms.AnchorStyles.Right)));
+           this.btnMDIForm.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                       | System.Windows.Forms.AnchorStyles.Right)));
            this.btnMDIForm.Location = new System.Drawing.Point(33, 106);
            this.btnMDIForm.Name = "btnMDIForm";
            this.btnMDIForm.Size = new System.Drawing.Size(213, 23);
@@ -140,7 +138,7 @@ namespace RibbonDemo
            // 
            // cmbOrbStyle
            // 
-           this.cmbOrbStyle.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+           this.cmbOrbStyle.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
            this.cmbOrbStyle.FormattingEnabled = true;
            this.cmbOrbStyle.Location = new System.Drawing.Point(33, 42);
            this.cmbOrbStyle.Name = "cmbOrbStyle";
@@ -149,9 +147,9 @@ namespace RibbonDemo
            // 
            // cmbColor
            // 
-           this.cmbColor.Anchor = ((Majorsilence.Forms.AnchorStyles)(((Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left)
-                       | Majorsilence.Forms.AnchorStyles.Right)));
-           this.cmbColor.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+           this.cmbColor.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+                       | System.Windows.Forms.AnchorStyles.Right)));
+           this.cmbColor.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
            this.cmbColor.FormattingEnabled = true;
            this.cmbColor.Location = new System.Drawing.Point(131, 42);
            this.cmbColor.Name = "cmbColor";
@@ -161,7 +159,7 @@ namespace RibbonDemo
            // Form1
            // 
            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-           this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+           this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
            this.ClientSize = new System.Drawing.Size(282, 298);
            this.Controls.Add(this.cmbColor);
            this.Controls.Add(this.cmbOrbStyle);
@@ -174,7 +172,7 @@ namespace RibbonDemo
            this.Controls.Add(this.btTestForm);
            this.Controls.Add(this.btMainForm);
            this.Name = "Form1";
-           this.StartPosition = Majorsilence.Forms.FormStartPosition.CenterScreen;
+           this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
            this.Text = "Form1";
            this.ResumeLayout(false);
            this.PerformLayout();

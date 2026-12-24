@@ -1,7 +1,6 @@
-using System.Drawing;
-using System;
+﻿using System.Drawing;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// Helper functions for RTL and LTR layout

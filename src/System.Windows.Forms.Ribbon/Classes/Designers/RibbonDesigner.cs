@@ -13,15 +13,14 @@
 using System.ComponentModel;
 using System.ComponentModel.Design;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
-using Majorsilence.Forms.Design;
-using Majorsilence.Forms.Design.Behavior;
-using Majorsilence.Forms.Ribbons.RibbonHelpers;
-using System;
+using System.Drawing.Drawing2D;
+using System.Windows.Forms.Design;
+using System.Windows.Forms.Design.Behavior;
+using System.Windows.Forms.RibbonHelpers;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
+    [System.Security.Permissions.PermissionSet(System.Security.Permissions.SecurityAction.Demand, Name = "FullTrust")]
     public class RibbonDesigner
        : ControlDesigner
     {

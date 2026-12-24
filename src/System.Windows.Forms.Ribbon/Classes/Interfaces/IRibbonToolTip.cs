@@ -1,4 +1,4 @@
-// *********************************
+﻿// *********************************
 // Message from Original Author:
 //
 // 2008 Jose Menendez Poo
@@ -9,10 +9,9 @@
 // Original project from http://ribbon.codeplex.com/
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
-using Majorsilence.Forms.Drawing;
-using System;
+using System.Drawing;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public interface IRibbonToolTip
     {

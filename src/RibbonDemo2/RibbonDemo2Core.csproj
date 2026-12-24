@@ -3,6 +3,7 @@
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>RibbonDemo2</AssemblyName>
+    <NoWarn>$(NoWarn);CS0436</NoWarn>
     <RootNamespace>RibbonDemo2</RootNamespace>
     <Authors>RibbonWinForms</Authors>
     <Company>RibbonWinForms</Company>
@@ -14,15 +15,24 @@
     <DefineConstants>TRACE;DEBUG;NetCore</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="..\System.Windows.Forms.Ribbon\RibbonWinFormsCore.csproj" />
+    <!-- The shim has its own System.Windows.Forms.Ribbon, RibbonItemGroup and Theme, so with a
+         ProjectReference those names are ambiguous (CS0433). Types compiled from source win over
+         referenced ones, so the demos build the library's source in. CS0436 is the compiler
+         reporting that choice. -->
+    <Compile Include="..\System.Windows.Forms.Ribbon\**\*.cs" Exclude="..\System.Windows.Forms.Ribbon\bin\**;..\System.Windows.Forms.Ribbon\obj\**;..\System.Windows.Forms.Ribbon\Setup\**;..\System.Windows.Forms.Ribbon\Properties\**;..\System.Windows.Forms.Ribbon\GlobalSuppressions.cs;..\System.Windows.Forms.Ribbon\NativeMethods.cs" LinkBase="Ribbon" />
+    <Using Include="System.ComponentModel.Design.UITypeEditor" Alias="UITypeEditor" />
+    <PackageReference Include="System.Security.Permissions" Version="10.0.0" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Majorsilence.Forms" Version="26.0.32" />
-    <PackageReference Include="Majorsilence.Forms.Avalonia" Version="26.0.32" />
+    <PackageReference Include="Majorsilence.Forms.WinFormsShims.Compat" Version="26.12.1" />
+    <PackageReference Include="Majorsilence.Forms.WinFormsShims.Compat.Avalonia" Version="26.12.1" />
   </ItemGroup>
   <ItemGroup>
     <!-- Settings.Designer.cs derives from ApplicationSettingsBase, which moved out of the shared
          framework into this package after .NET Framework. -->
     <PackageReference Include="System.Configuration.ConfigurationManager" Version="9.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\WinFormsShimResources.cs" Link="WinFormsShimResources.cs" />
   </ItemGroup>
 </Project>

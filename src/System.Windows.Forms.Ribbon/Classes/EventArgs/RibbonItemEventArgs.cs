@@ -1,4 +1,4 @@
-// *********************************
+﻿// *********************************
 // Message from Original Author:
 //
 // 2008 Jose Menendez Poo
@@ -10,9 +10,7 @@
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
 
-using System;
-
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonItemEventArgs : EventArgs
     {

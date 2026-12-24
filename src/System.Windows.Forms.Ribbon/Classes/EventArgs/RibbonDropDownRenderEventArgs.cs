@@ -1,13 +1,12 @@
-/*
+﻿/*
  
  2011 Thomas Koglbauer
  * 
  */
 
-using Majorsilence.Forms.Drawing;
-using System;
+using System.Drawing;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonDropDownRenderEventArgs
         : EventArgs

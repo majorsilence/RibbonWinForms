@@ -5,9 +5,8 @@
 
 using System.Collections;
 using System.Collections.Generic;
-using System;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// There is no HashSet&lt;T&gt; available in .net 2.0.

@@ -1,11 +1,11 @@
-//using Microsoft.VisualBasic;
+﻿//using Microsoft.VisualBasic;
 //using System;
 //using System.Collections;
 //using System.Collections.Generic;
 //using System.Data;
 //using System.Diagnostics;
 
-//namespace Majorsilence.Forms
+//namespace System.Windows.Forms
 //{
 //    public class ToolStripColors
 //    {
@@ -35,21 +35,21 @@
 //        public static System.Drawing.Color clrToolstripBtnBorder = System.Drawing.Color.FromArgb(255, 133, 158, 191);
 
 //        #region "Brushes"
-//        public static Majorsilence.Forms.Drawing.SolidBrush yellowHighlight = new Majorsilence.Forms.Drawing.SolidBrush(highlightColor);
-//        public static Majorsilence.Forms.Drawing.SolidBrush BGshadowSolid = new Majorsilence.Forms.Drawing.SolidBrush(clrVerBG_Shadow);
-//        public static Majorsilence.Forms.Drawing.SolidBrush btnBorderGoldSelectedSolid = new Majorsilence.Forms.Drawing.SolidBrush(clrToolstripBtnBorder_Gold_Selected);
+//        public static System.Drawing.SolidBrush yellowHighlight = new System.Drawing.SolidBrush(highlightColor);
+//        public static System.Drawing.SolidBrush BGshadowSolid = new System.Drawing.SolidBrush(clrVerBG_Shadow);
+//        public static System.Drawing.SolidBrush btnBorderGoldSelectedSolid = new System.Drawing.SolidBrush(clrToolstripBtnBorder_Gold_Selected);
 
-//        public static Majorsilence.Forms.Drawing.SolidBrush btnBorderGoldPressedSolid = new Majorsilence.Forms.Drawing.SolidBrush(clrToolstripBtnBorder_Gold_Pressed);
-//        public static Majorsilence.Forms.Drawing.SolidBrush Solid = new Majorsilence.Forms.Drawing.SolidBrush(clrToolstripBtnBorder);
-//        public static Majorsilence.Forms.Drawing.SolidBrush TextSolidPressed_Selected = new Majorsilence.Forms.Drawing.SolidBrush(clrBtn_FColorPressed_Selected);
-//        public static Majorsilence.Forms.Drawing.SolidBrush TextSolid = new Majorsilence.Forms.Drawing.SolidBrush(clrBtn_FColor);
-//        public static Majorsilence.Forms.Drawing.SolidBrush OPCTextSolidPressed_Selected = new Majorsilence.Forms.Drawing.SolidBrush(System.Drawing.Color.FromArgb(_Opacity, clrBtn_FColorPressed_Selected));
+//        public static System.Drawing.SolidBrush btnBorderGoldPressedSolid = new System.Drawing.SolidBrush(clrToolstripBtnBorder_Gold_Pressed);
+//        public static System.Drawing.SolidBrush Solid = new System.Drawing.SolidBrush(clrToolstripBtnBorder);
+//        public static System.Drawing.SolidBrush TextSolidPressed_Selected = new System.Drawing.SolidBrush(clrBtn_FColorPressed_Selected);
+//        public static System.Drawing.SolidBrush TextSolid = new System.Drawing.SolidBrush(clrBtn_FColor);
+//        public static System.Drawing.SolidBrush OPCTextSolidPressed_Selected = new System.Drawing.SolidBrush(System.Drawing.Color.FromArgb(_Opacity, clrBtn_FColorPressed_Selected));
 //        #endregion
-//        public static Majorsilence.Forms.Drawing.SolidBrush OPCTextSolid = new Majorsilence.Forms.Drawing.SolidBrush(System.Drawing.Color.FromArgb(_Opacity, clrBtn_FColor));
+//        public static System.Drawing.SolidBrush OPCTextSolid = new System.Drawing.SolidBrush(System.Drawing.Color.FromArgb(_Opacity, clrBtn_FColor));
 
 //        #region "Pens"
 //        #endregion
-//        public static Majorsilence.Forms.Drawing.Pen Pen = new Majorsilence.Forms.Drawing.Pen(clrToolstripBtnBorder);
+//        public static System.Drawing.Pen Pen = new System.Drawing.Pen(clrToolstripBtnBorder);
 
 //        #region "Selected"
 //        public static System.Drawing.Color clrToolstripBtnGrad_WhiteGold_Selected = System.Drawing.Color.FromArgb(255, 255, 245, 192);

@@ -10,14 +10,12 @@
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
+using System.Drawing.Drawing2D;
 using System.Runtime.InteropServices;
 using System.Security.Permissions;
-using Majorsilence.Forms.Ribbons.RibbonHelpers;
-using System;
+using System.Windows.Forms.RibbonHelpers;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// This class is used to make a form able to contain a ribbon on the non-client area.

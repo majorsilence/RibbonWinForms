@@ -11,10 +11,8 @@
 
 
 using System.ComponentModel.Design;
-using Majorsilence.Forms.Design;
-using System;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonQuickAccessToolbarItemCollectionEditor
         : CollectionEditor

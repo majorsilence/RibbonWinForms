@@ -6,11 +6,9 @@
 using System.ComponentModel;
 using System.Diagnostics;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
-using System;
+using System.Drawing.Drawing2D;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// CustomizedToolTip to create tooltips with Image.
@@ -42,7 +40,7 @@ namespace Majorsilence.Forms.Ribbons
         #endregion
 
         /// <summary>
-        /// New Popup Eventhandler. Is handled before <see cref="Majorsilence.Forms.ToolTip.Popup"/>.
+        /// New Popup Eventhandler. Is handled before <see cref="System.Windows.Forms.ToolTip.Popup"/>.
         /// </summary>
         public new event PopupEventHandler Popup;
 

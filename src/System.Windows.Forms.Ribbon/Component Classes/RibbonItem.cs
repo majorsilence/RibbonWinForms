@@ -13,10 +13,8 @@
 using System.ComponentModel;
 using System.ComponentModel.Design;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using System;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     [DesignTimeVisible(false)]
     public abstract class RibbonItem : Component, IRibbonElement, IRibbonToolTip

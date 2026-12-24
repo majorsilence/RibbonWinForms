@@ -1,8 +1,5 @@
-using System;
-using Majorsilence.Forms.Ribbons;
-using Ribbon = Majorsilence.Forms.Ribbons.Ribbon;
-using Theme = Majorsilence.Forms.Ribbons.Theme;
-using Majorsilence.Forms;
+﻿using System;
+using System.Windows.Forms;
 
 namespace RibbonDemo
 {
@@ -23,7 +20,7 @@ namespace RibbonDemo
            {
               cmbColor.Items.Add(value);
            }
-           cmbColor.SelectedIndex = cmbColor.Items.Count - 1;
+           cmbColor.SelectedIndex = cmbOrbStyle.Items.Count - 1;
         }
 
         private void btBlackForm_Click(object sender, EventArgs e)
@@ -73,24 +70,12 @@ namespace RibbonDemo
             f.Show();
         }
 
-        private void ApplySelectedTheme(Form f)
-        {
-           if (f == null)
-              return;
-           ApplySelectedTheme(f.Controls);
-        }
-
-        private void ApplySelectedTheme(Control c)
+        private void ApplySelectedTheme(Form c)
         {
            if(c == null)
               return;
-           ApplySelectedTheme(c.Controls);
-        }
-
-        private void ApplySelectedTheme(Control.ControlCollection controls)
-        {
            Ribbon ribbon = null;
-           foreach (Control child in controls)
+           foreach (Control child in c.Controls)
            {
               ribbon = child as Ribbon;
               if (ribbon != null)

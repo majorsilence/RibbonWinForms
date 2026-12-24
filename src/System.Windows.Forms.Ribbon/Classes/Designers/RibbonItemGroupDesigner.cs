@@ -10,9 +10,7 @@
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
 
-using System;
-
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     internal class RibbonItemGroupDesigner
         : RibbonElementWithItemCollectionDesigner

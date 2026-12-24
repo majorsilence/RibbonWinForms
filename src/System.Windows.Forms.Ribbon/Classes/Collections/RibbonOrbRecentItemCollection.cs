@@ -4,8 +4,9 @@ using System.Text;
 using System.ComponentModel;
 using System.Drawing.Design;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
+    [Editor(typeof(RibbonOrbRecentItemCollectionEditor), typeof(UITypeEditor))]
     public class RibbonOrbRecentItemCollection : RibbonItemCollection
     {
     }

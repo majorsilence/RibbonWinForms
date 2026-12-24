@@ -1,8 +1,6 @@
-using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using System;
+﻿using System.Drawing;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonToolTipRenderEventArgs : RibbonRenderEventArgs //, IDisposable
     {

@@ -1,5 +1,4 @@
-using Majorsilence.Forms;
-using Majorsilence.Forms.Ribbons;
+using System.Windows.Forms;
 
 namespace RibbonDemo
 {

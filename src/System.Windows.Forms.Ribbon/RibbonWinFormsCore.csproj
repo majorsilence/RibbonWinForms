@@ -31,7 +31,16 @@
     <Compile Remove="NativeMethods.cs" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Majorsilence.Forms" Version="26.0.32" />
-    <PackageReference Include="Majorsilence.Forms.Avalonia" Version="26.0.32" />
+    <PackageReference Include="Majorsilence.Forms.WinFormsShims.Compat" Version="26.12.1" />
+    <PackageReference Include="Majorsilence.Forms.WinFormsShims.Compat.Avalonia" Version="26.12.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The shim declares UITypeEditor in System.ComponentModel.Design; WinForms has it in System.Drawing.Design. -->
+    <Using Include="System.ComponentModel.Design.UITypeEditor" Alias="UITypeEditor" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- RibbonDesigner's [PermissionSet] attribute. -->
+    <PackageReference Include="System.Security.Permissions" Version="10.0.0" />
   </ItemGroup>
 </Project>

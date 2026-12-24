@@ -1,4 +1,4 @@
-namespace RibbonDemo
+﻿namespace RibbonDemo
 {
    partial class QiosCaptionTest
    {
@@ -32,11 +32,11 @@ namespace RibbonDemo
          this.QRibbonApplicationButton1 = new Qios.DevSuite.Components.Ribbon.QRibbonApplicationButton();
          this.qCompositeMenuItem1 = new Qios.DevSuite.Components.QCompositeMenuItem();
          this.QRibbonLaunchBar1 = new Qios.DevSuite.Components.Ribbon.QRibbonLaunchBar();
-         this.ribbon1 = new Majorsilence.Forms.Ribbons.Ribbon();
-         this.ribbonTab2 = new Majorsilence.Forms.Ribbons.RibbonTab();
-         this.ribbonPanel2 = new Majorsilence.Forms.Ribbons.RibbonPanel();
-         this.ribbonPanel1 = new Majorsilence.Forms.Ribbons.RibbonPanel();
-         this.ribbonTab1 = new Majorsilence.Forms.Ribbons.RibbonTab();
+         this.ribbon1 = new System.Windows.Forms.Ribbon();
+         this.ribbonTab2 = new System.Windows.Forms.RibbonTab();
+         this.ribbonPanel2 = new System.Windows.Forms.RibbonPanel();
+         this.ribbonPanel1 = new System.Windows.Forms.RibbonPanel();
+         this.ribbonTab1 = new System.Windows.Forms.RibbonTab();
          ((System.ComponentModel.ISupportInitialize)(this.QRibbonCaption1)).BeginInit();
          this.SuspendLayout();
          // 
@@ -62,7 +62,7 @@ namespace RibbonDemo
          // ribbon1
          // 
          this.ribbon1.CaptionBarVisible = false;
-         this.ribbon1.Font = new Majorsilence.Forms.Drawing.Font("Trebuchet MS", 9.75F, Majorsilence.Forms.Drawing.FontStyle.Bold);
+         this.ribbon1.Font = new System.Drawing.Font("Trebuchet MS", 9.75F, System.Drawing.FontStyle.Bold);
          this.ribbon1.Location = new System.Drawing.Point(0, 28);
          this.ribbon1.Minimized = false;
          this.ribbon1.Name = "ribbon1";
@@ -89,7 +89,7 @@ namespace RibbonDemo
          this.ribbon1.Size = new System.Drawing.Size(756, 136);
          this.ribbon1.TabIndex = 5;
          this.ribbon1.Tabs.Add(this.ribbonTab2);
-         this.ribbon1.TabsMargin = new Majorsilence.Forms.Padding(55, 2, 20, 0);
+         this.ribbon1.TabsMargin = new System.Windows.Forms.Padding(55, 2, 20, 0);
          this.ribbon1.TabSpacing = 6;
          this.ribbon1.Text = "ribbon1";
          // 
@@ -118,7 +118,7 @@ namespace RibbonDemo
          // QiosCaptionTest
          // 
          this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-         this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+         this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
          this.ClientSize = new System.Drawing.Size(756, 305);
          this.Controls.Add(this.ribbon1);
          this.Controls.Add(this.QRibbonCaption1);
@@ -131,14 +131,14 @@ namespace RibbonDemo
 
       #endregion
 
-      private Majorsilence.Forms.Ribbons.RibbonPanel ribbonPanel1;
-      private Majorsilence.Forms.Ribbons.RibbonTab ribbonTab1;
-      private Majorsilence.Forms.Ribbons.RibbonTab ribbonTab2;
-      private Majorsilence.Forms.Ribbons.RibbonPanel ribbonPanel2;
+      private System.Windows.Forms.RibbonPanel ribbonPanel1;
+      private System.Windows.Forms.RibbonTab ribbonTab1;
+      private System.Windows.Forms.RibbonTab ribbonTab2;
+      private System.Windows.Forms.RibbonPanel ribbonPanel2;
       internal Qios.DevSuite.Components.Ribbon.QRibbonCaption QRibbonCaption1;
       internal Qios.DevSuite.Components.Ribbon.QRibbonApplicationButton QRibbonApplicationButton1;
       internal Qios.DevSuite.Components.Ribbon.QRibbonLaunchBar QRibbonLaunchBar1;
-      private Majorsilence.Forms.Ribbons.Ribbon ribbon1;
+      private System.Windows.Forms.Ribbon ribbon1;
       private Qios.DevSuite.Components.QCompositeMenuItem qCompositeMenuItem1;
    }
 }

@@ -1,6 +1,5 @@
-using System;
-using Majorsilence.Forms.Ribbons;
-using Majorsilence.Forms;
+﻿using System;
+using System.Windows.Forms;
 using RibbonDemo2.Properties;
 
 namespace RibbonDemo2
@@ -89,23 +88,19 @@ namespace RibbonDemo2
             OpenForm(typeof(frmForm3));
         }
 
+        // The shim's Form is not a Control, so it cannot be found again in panel1.Controls.
+        private Form _hostedForm;
+
         private void OpenForm(Type t)
         {
-            foreach(var c in panel1.Controls)
-            {
-                // Majorsilence.Forms.Form is not a Control, so a control collection can never contain
-                // one; close the form each hosted control belongs to instead.
-                if (c is Control child && child.FindForm () is { } form)
-                {
-                    form.Close();
-                    form.Dispose();
-                }
-            }
+            _hostedForm?.Close();
+            _hostedForm?.Dispose();
 
             Form f = (Form)Activator.CreateInstance(t);
             f.FormBorderStyle = FormBorderStyle.None;
             f.TopLevel = false;
             f.Parent = panel1;
+            _hostedForm = f;
             f.WindowState = FormWindowState.Maximized;
             f.Show();
 

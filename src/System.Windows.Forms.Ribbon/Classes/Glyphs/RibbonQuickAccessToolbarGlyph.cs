@@ -1,12 +1,9 @@
 
 using System.Drawing;
-using SystemFonts = Majorsilence.Forms.SystemFonts;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
-using Majorsilence.Forms.Design.Behavior;
-using System;
+using System.Drawing.Drawing2D;
+using System.Windows.Forms.Design.Behavior;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonQuickAccessToolbarGlyph
         : Glyph

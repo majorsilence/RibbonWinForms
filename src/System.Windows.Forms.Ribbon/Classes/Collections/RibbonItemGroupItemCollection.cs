@@ -11,9 +11,8 @@
 
 
 using System.Collections.Generic;
-using System;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// Represents a collection of items that is hosted by the RibbonItemGroup

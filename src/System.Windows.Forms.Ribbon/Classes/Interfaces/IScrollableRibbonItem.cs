@@ -11,9 +11,8 @@
 
 
 using System.Drawing;
-using System;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// Implemented by Ribbon items that has scrollable content

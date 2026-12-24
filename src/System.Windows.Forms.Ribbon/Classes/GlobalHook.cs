@@ -14,9 +14,8 @@ using System.ComponentModel;
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Security.Permissions;
-using System;
 
-namespace Majorsilence.Forms.Ribbons.RibbonHelpers
+namespace System.Windows.Forms.RibbonHelpers
 {
     internal class GlobalHook
         : IDisposable

@@ -12,9 +12,8 @@
 
 using System.Collections.Generic;
 using System.Drawing;
-using System;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// Exposes GetItems, to indicate that the type contains a collection of RibbonItems

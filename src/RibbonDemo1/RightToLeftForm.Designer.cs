@@ -1,7 +1,5 @@
-using System.ComponentModel;
-using Majorsilence.Forms.Ribbons;
-using Ribbon = Majorsilence.Forms.Ribbons.Ribbon;
-using Majorsilence.Forms;
+﻿using System.ComponentModel;
+using System.Windows.Forms;
 
 namespace RibbonDemo
 {
@@ -33,18 +31,18 @@ namespace RibbonDemo
         /// </summary>
         private void InitializeComponent()
         {
-            Majorsilence.Forms.ComponentResourceManager resources = new Majorsilence.Forms.ComponentResourceManager(typeof(RightToLeftForm));
-            this.ribbon1 = new Majorsilence.Forms.Ribbons.Ribbon();
-            this.ribbonTab1 = new Majorsilence.Forms.Ribbons.RibbonTab();
-            this.ribbonPanel1 = new Majorsilence.Forms.Ribbons.RibbonPanel();
-            this.ribbonPanel2 = new Majorsilence.Forms.Ribbons.RibbonPanel();
-            this.ribbonButton1 = new Majorsilence.Forms.Ribbons.RibbonButton();
-            this.ribbonPanel3 = new Majorsilence.Forms.Ribbons.RibbonPanel();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(RightToLeftForm));
+            this.ribbon1 = new System.Windows.Forms.Ribbon();
+            this.ribbonTab1 = new System.Windows.Forms.RibbonTab();
+            this.ribbonPanel1 = new System.Windows.Forms.RibbonPanel();
+            this.ribbonPanel2 = new System.Windows.Forms.RibbonPanel();
+            this.ribbonButton1 = new System.Windows.Forms.RibbonButton();
+            this.ribbonPanel3 = new System.Windows.Forms.RibbonPanel();
             this.SuspendLayout();
             // 
             // ribbon1
             // 
-            this.ribbon1.Font = new Majorsilence.Forms.Drawing.Font("Segoe UI", 9F);
+            this.ribbon1.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.ribbon1.Location = new System.Drawing.Point(0, 0);
             this.ribbon1.Minimized = false;
             this.ribbon1.Name = "ribbon1";
@@ -71,11 +69,11 @@ namespace RibbonDemo
             this.ribbon1.QuickAccessToolbar.ToolTip = null;
             this.ribbon1.QuickAccessToolbar.ToolTipTitle = null;
             this.ribbon1.QuickAccessToolbar.Value = null;
-            this.ribbon1.RightToLeft = Majorsilence.Forms.RightToLeft.Yes;
+            this.ribbon1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.ribbon1.Size = new System.Drawing.Size(557, 141);
             this.ribbon1.TabIndex = 0;
             this.ribbon1.Tabs.Add(this.ribbonTab1);
-            this.ribbon1.TabsMargin = new Majorsilence.Forms.Padding(12, 26, 20, 0);
+            this.ribbon1.TabsMargin = new System.Windows.Forms.Padding(12, 26, 20, 0);
             this.ribbon1.TabSpacing = 6;
             this.ribbon1.Text = "ribbon1";
             // 
@@ -87,7 +85,7 @@ namespace RibbonDemo
             this.ribbonTab1.Tag = null;
             this.ribbonTab1.Text = "ribbonTab1";
             this.ribbonTab1.ToolTip = null;
-            this.ribbonTab1.ToolTipIcon = Majorsilence.Forms.ToolTipIcon.None;
+            this.ribbonTab1.ToolTipIcon = System.Windows.Forms.ToolTipIcon.None;
             this.ribbonTab1.ToolTipImage = null;
             this.ribbonTab1.ToolTipTitle = null;
             this.ribbonTab1.Value = null;
@@ -107,12 +105,12 @@ namespace RibbonDemo
             // 
             this.ribbonButton1.AltKey = null;
             this.ribbonButton1.CheckedGroup = null;
-            this.ribbonButton1.DropDownArrowDirection = Majorsilence.Forms.Ribbons.RibbonArrowDirection.Down;
+            this.ribbonButton1.DropDownArrowDirection = System.Windows.Forms.RibbonArrowDirection.Down;
             this.ribbonButton1.DropDownArrowSize = new System.Drawing.Size(5, 3);
             this.ribbonButton1.Image = global::RibbonDemo.Properties.Resources.find32;
             this.ribbonButton1.ShowFlashImage = false;
-            this.ribbonButton1.SmallImage = ((Majorsilence.Forms.Drawing.Image)(resources.GetObject("ribbonButton1.SmallImage")));
-            this.ribbonButton1.Style = Majorsilence.Forms.Ribbons.RibbonButtonStyle.Normal;
+            this.ribbonButton1.SmallImage = ((System.Drawing.Image)(resources.GetObject("ribbonButton1.SmallImage")));
+            this.ribbonButton1.Style = System.Windows.Forms.RibbonButtonStyle.Normal;
             this.ribbonButton1.Tag = null;
             this.ribbonButton1.Text = "ribbonButton1";
             this.ribbonButton1.ToolTip = null;
@@ -127,7 +125,7 @@ namespace RibbonDemo
             // RightToLeftForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(557, 262);
             this.Controls.Add(this.ribbon1);
             this.Name = "RightToLeftForm";

@@ -10,10 +10,9 @@
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
 using System.ComponentModel;
-using Majorsilence.Forms.Drawing;
-using System;
+using System.Drawing;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonOrbOptionButton
         : RibbonButton

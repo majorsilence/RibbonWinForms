@@ -12,11 +12,9 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
-using System;
+using System.Drawing.Drawing2D;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonOrbDropDown
          : RibbonPopup

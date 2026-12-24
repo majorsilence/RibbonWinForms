@@ -9,9 +9,7 @@
 // Original project from http://ribbon.codeplex.com/
 // Continue to support and maintain by http://officeribbon.codeplex.com/
 
-using System;
-
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonProfesionalRendererColorTableBlue
         : RibbonProfesionalRendererColorTable
@@ -162,16 +160,13 @@ namespace Majorsilence.Forms.Ribbons
             TabText_2013 = FromHex("#0072C6");
             TabTextSelected_2013 = FromHex("#444444");
             PanelBorder_2013 = FromHex("#15428B");
-            // Kept in step with the base table, which is what RibbonTheme.Blue actually resolves to
-            // (Theme.cs maps both Blue and Normal to RibbonProfesionalRendererColorTable, so this
-            // class is currently never instantiated).
-            RibbonBackground_2013 = FromHex("#D6E3F0");
+            RibbonBackground_2013 = FromHex("#FFFFFF");
             TabCompleteBackground_2013 = FromHex("#FFFFFF");
-            TabNormalBackground_2013 = FromHex("#D6E3F0");
+            TabNormalBackground_2013 = FromHex("#FFFFFF");
             TabActiveBackbround_2013 = FromHex("#FFFFFF");
-            TabBorder_2013 = FromHex("#A3BCD9");
-            TabCompleteBorder_2013 = FromHex("#A3BCD9");
-            TabActiveBorder_2013 = FromHex("#A3BCD9");
+            TabBorder_2013 = FromHex("#D4D4D4");
+            TabCompleteBorder_2013 = FromHex("#D4D4D4");
+            TabActiveBorder_2013 = FromHex("#D4D4D4");
             OrbButtonText_2013 = FromHex("#FFFFFF");
             PanelText_2013 = FromHex("#666666");
             RibbonItemText_2013 = FromHex("#444444");

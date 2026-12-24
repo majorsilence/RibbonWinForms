@@ -12,19 +12,17 @@
 
 using System.ComponentModel;
 using System.Drawing;
-using SystemFonts = Majorsilence.Forms.SystemFonts;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
-using Majorsilence.Forms.Drawing.Text;
+using System.Drawing.Drawing2D;
+using System.Drawing.Text;
 using System.Security.Permissions;
-using Majorsilence.Forms.Ribbons.RibbonHelpers;
-using System;
+using System.Windows.Forms.RibbonHelpers;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// Provides a Ribbon toolbar
     /// </summary>
+    [Designer(typeof(RibbonDesigner))]
     public class Ribbon
          : Control, IMessageFilter
     {
@@ -189,7 +187,8 @@ namespace Majorsilence.Forms.Ribbons
 
                 Application.AddMessageFilter(this);
 
-                var form = parent?.FindForm ();
+                // The shim's Form is not a Control, so a parent can never be cast to one.
+                var form = parent?.FindForm();
                 if (form != null)
                 {
                     form.KeyPreview = true;
@@ -638,7 +637,7 @@ namespace Majorsilence.Forms.Ribbons
         {
             get
             {
-                IRibbonForm irf = FindForm () as IRibbonForm;
+                IRibbonForm irf = FindForm() as IRibbonForm;
 
                 if (irf != null)
                 {
@@ -684,7 +683,7 @@ namespace Majorsilence.Forms.Ribbons
                     actual = RibbonWindowMode.NonClientAreaCustomDrawn;
                 }
 
-                if (FormHelper == null || (actual == RibbonWindowMode.NonClientAreaCustomDrawn && !WinApi.IsWindows))
+                if (FormHelper == null || (actual == RibbonWindowMode.NonClientAreaCustomDrawn && Environment.OSVersion.Platform != PlatformID.Win32NT))
                 {
                     actual = RibbonWindowMode.InsideWindow;
                 }
@@ -1379,7 +1378,7 @@ namespace Majorsilence.Forms.Ribbons
         }
 
         #region cr
-        private string cr => "Professional Ribbon\n\n2009 Jos?Manuel Menï¿½ndez Poo\nwww.menendezpoo.com";
+        private string cr => "Professional Ribbon\n\n2009 Jos?Manuel Menéndez Poo\nwww.menendezpoo.com";
 
         #endregion
 
@@ -1501,15 +1500,10 @@ namespace Majorsilence.Forms.Ribbons
         /// </summary>
         private void SetUpHooks()
         {
-            // GlobalHook is a raw SetWindowsHookEx call into user32.dll, which does not exist off
-            // Windows, so constructing one there throws DllNotFoundException and takes the process
-            // down. Popups dismiss themselves via ToolStripDropDown.AutoClose instead - see
-            // RibbonPopup.Show. Mouse-wheel-over-popup and auto-collapsing a minimized ribbon on an
-            // outside click are the two behaviours that stay Windows-only.
+            // GlobalHook is SetWindowsHookEx in user32.dll, which throws DllNotFoundException off
+            // Windows. Popups close themselves there instead (AutoClose, see RibbonPopup.Show).
             if (!WinApi.IsWindows)
-            {
                 return;
-            }
 
             if (RibbonDesigner.Current == null)
             {
@@ -2403,7 +2397,7 @@ namespace Majorsilence.Forms.Ribbons
         /// <summary>
         /// Overriden. Raises the Paint event and draws all the Ribbon content
         /// </summary>
-        /// <param name="e">A <see cref="T:Majorsilence.Forms.PaintEventArgs"></see> that contains the event data.</param>
+        /// <param name="e">A <see cref="T:System.Windows.Forms.PaintEventArgs"></see> that contains the event data.</param>
         protected override void OnPaint(PaintEventArgs e)
         {
             if (_updatingSuspended) return;
@@ -2452,7 +2446,7 @@ namespace Majorsilence.Forms.Ribbons
         /// <summary>
         /// Overriden. Raises the MouseMove event and tunnels the message to child elements
         /// </summary>
-        /// <param name="e">A <see cref="T:Majorsilence.Forms.MouseEventArgs"></see> that contains the event data.</param>
+        /// <param name="e">A <see cref="T:System.Windows.Forms.MouseEventArgs"></see> that contains the event data.</param>
         protected override void OnMouseMove(MouseEventArgs e)
         {
             //Console.WriteLine("Ribbon: " + e.Location.ToString());
@@ -2566,7 +2560,7 @@ namespace Majorsilence.Forms.Ribbons
         /// <summary>
         /// Overriden. Raises the MouseUp event and tunnels the message to child elements
         /// </summary>
-        /// <param name="e">A <see cref="T:Majorsilence.Forms.MouseEventArgs"></see> that contains the event data.</param>
+        /// <param name="e">A <see cref="T:System.Windows.Forms.MouseEventArgs"></see> that contains the event data.</param>
         protected override void OnMouseUp(MouseEventArgs e)
         {
             base.OnMouseUp(e);
@@ -2673,7 +2667,7 @@ namespace Majorsilence.Forms.Ribbons
             {
                 BorderMode = BorderMode;
 
-                if (FindForm () is IRibbonForm)
+                if (FindForm() is IRibbonForm)
                 {
                     FormHelper.Ribbon = this;
                 }
@@ -2681,7 +2675,7 @@ namespace Majorsilence.Forms.Ribbons
 
             if (Parent != null)
             {
-                Form? parentForm = Parent.FindForm ();
+                Form parentForm = Parent.FindForm();
                 if (parentForm != null)
                     parentForm.Deactivate += parentForm_Deactivate;
             }

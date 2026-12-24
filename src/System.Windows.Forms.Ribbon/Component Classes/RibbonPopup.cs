@@ -12,13 +12,11 @@
 
 using System.ComponentModel;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
+using System.Drawing.Drawing2D;
 using System.Security.Permissions;
-using Majorsilence.Forms.Ribbons.RibbonHelpers;
-using System;
+using System.Windows.Forms.RibbonHelpers;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     [ToolboxItem(false)]
     public class RibbonPopup
@@ -91,10 +89,7 @@ namespace Majorsilence.Forms.Ribbons
                 ToolStripControlHost host = new ToolStripControlHost(this);
                 WrappedDropDown = new RibbonWrappedDropDown
                 {
-                    // On Windows the Ribbon's global mouse/keyboard hooks drive dismissal, so
-                    // AutoClose stays off and the popup is closed explicitly. Those hooks cannot be
-                    // installed off Windows, so there the drop-down has to close itself.
-                    AutoClose = RibbonDesigner.Current != null || !WinApi.IsWindows
+                    AutoClose = RibbonDesigner.Current != null || !WinApi.IsWindows // no global hooks to close it off Windows
                 };
                 WrappedDropDown.Items.Add(host);
 

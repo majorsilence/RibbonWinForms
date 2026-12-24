@@ -1,6 +1,4 @@
-using System;
-
-namespace Majorsilence.Forms.Ribbons
+﻿namespace System.Windows.Forms
 {
     public enum RibbonTheme
     {

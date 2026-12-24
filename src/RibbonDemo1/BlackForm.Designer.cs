@@ -47,7 +47,7 @@ namespace RibbonDemo
            // BlackForm
            // 
            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-           this.AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+           this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
            this.BackColor = System.Drawing.Color.DimGray;
            this.ClientSize = new System.Drawing.Size(1211, 264);
            this.Name = "BlackForm";

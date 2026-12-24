@@ -13,16 +13,16 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
-using System;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     /// <summary>
     /// A container for grouping buttons on the Ribbon. Prevents the buttons from being separated the owner panel is resized.
     /// An example group could be the Bold, Italic and Underline buttons in th eFont panel of Word. The buttons cannot be separated
     /// and disappear together when the panel size is reduced.
     /// </summary>
-    //[Designer("Majorsilence.Forms.RibbonQuickAccessToolbarDesigner")]
+    //[Designer("System.Windows.Forms.RibbonQuickAccessToolbarDesigner")]
+    [Designer(typeof(RibbonItemGroupDesigner))]
     public class RibbonItemGroup : RibbonItem,
         IContainsSelectableRibbonItems, IContainsRibbonComponents
     {

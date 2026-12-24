@@ -1,12 +1,9 @@
 using System;
-using Majorsilence.Forms.Ribbons;
-using Theme = Majorsilence.Forms.Ribbons.Theme;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
-using Majorsilence.Forms;
+using System.Drawing.Drawing2D;
+using System.Windows.Forms;
 using RibbonDemo.Properties;
-using static Majorsilence.Forms.Ribbons.Theme;
+using static System.Windows.Forms.Theme;
 
 namespace RibbonDemo
 {

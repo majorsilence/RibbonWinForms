@@ -11,17 +11,13 @@
 
 
 using System.Drawing;
-using Majorsilence.Forms.VisualStyles;
-using SystemColors = Majorsilence.Forms.SystemColors;
-using SystemFonts = Majorsilence.Forms.SystemFonts;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
-using Majorsilence.Forms.Drawing.Text;
+using System.Drawing.Drawing2D;
+using System.Drawing.Text;
 using System.Text.RegularExpressions;
-using Majorsilence.Forms.Ribbons.RibbonHelpers;
-using System;
+using System.Windows.Forms.RibbonHelpers;
+using System.Windows.Forms.VisualStyles;
 
-namespace Majorsilence.Forms.Ribbons
+namespace System.Windows.Forms
 {
     public class RibbonProfessionalRenderer
          : RibbonRenderer
@@ -3573,34 +3569,19 @@ namespace Majorsilence.Forms.Ribbons
         #region TextBox
 
         /// <summary>
-        /// Picks the Office_2013 variant of a text box colour when the ribbon is in that orb style
-        /// and the active theme supplies one, otherwise keeps the colour shared with the other
-        /// styles. A null ribbon keeps the shared colour so the older overloads behave as before.
-        /// </summary>
-        private static Color TextBoxColor(Ribbon ribbon, Color shared, Color? office2013)
-        {
-            if (ribbon != null && ribbon.OrbStyle == RibbonOrbStyle.Office_2013 && office2013.HasValue)
-            {
-                return office2013.Value;
-            }
-
-            return shared;
-        }
-
-        /// <summary>
         /// Draws a disabled textbox
         /// </summary>
         /// <param name="g"></param>
         /// <param name="bounds"></param>
-        /// <param name="ribbon">Ribbon whose orb style selects the palette; null keeps the shared one.</param>
-        public void DrawTextBoxDisabled(Graphics g, Rectangle bounds, Ribbon ribbon = null)
+        public void DrawTextBoxDisabled(Graphics g, Rectangle bounds)
         {
-            using (SolidBrush b = new SolidBrush(TextBoxColor(ribbon, ColorTable.TextBoxDisabledBg, ColorTable.TextBoxDisabledBg_2013)))
+
+            using (SolidBrush b = new SolidBrush(SystemColors.Control))
             {
                 g.FillRectangle(b, bounds);
             }
 
-            using (Pen p = new Pen(TextBoxColor(ribbon, ColorTable.TextBoxDisabledBorder, ColorTable.TextBoxDisabledBorder_2013)))
+            using (Pen p = new Pen(ColorTable.TextBoxBorder))
             {
                 g.DrawRectangle(p, bounds);
             }
@@ -3612,16 +3593,15 @@ namespace Majorsilence.Forms.Ribbons
         /// </summary>
         /// <param name="g"></param>
         /// <param name="bounds"></param>
-        /// <param name="ribbon">Ribbon whose orb style selects the palette; null keeps the shared one.</param>
-        public void DrawTextBoxUnselected(Graphics g, Rectangle bounds, Ribbon ribbon = null)
+        public void DrawTextBoxUnselected(Graphics g, Rectangle bounds)
         {
 
-            using (SolidBrush b = new SolidBrush(TextBoxColor(ribbon, ColorTable.TextBoxUnselectedBg, ColorTable.TextBoxUnselectedBg_2013)))
+            using (SolidBrush b = new SolidBrush(ColorTable.TextBoxUnselectedBg))
             {
                 g.FillRectangle(b, bounds);
             }
 
-            using (Pen p = new Pen(TextBoxColor(ribbon, ColorTable.TextBoxBorder, ColorTable.TextBoxBorder_2013)))
+            using (Pen p = new Pen(ColorTable.TextBoxBorder))
             {
                 g.DrawRectangle(p, bounds);
             }
@@ -3633,18 +3613,17 @@ namespace Majorsilence.Forms.Ribbons
         /// </summary>
         /// <param name="g"></param>
         /// <param name="bounds"></param>
-        /// <param name="ribbon">Ribbon whose orb style selects the palette; null keeps the shared one.</param>
-        public void DrawTextBoxSelected(Graphics g, Rectangle bounds, Ribbon ribbon = null)
+        public void DrawTextBoxSelected(Graphics g, Rectangle bounds)
         {
             using (GraphicsPath path = RoundRectangle(bounds, 3))
             {
-                using (SolidBrush b = new SolidBrush(TextBoxColor(ribbon, ColorTable.TextBoxSelectedBg, ColorTable.TextBoxSelectedBg_2013)))
+                using (SolidBrush b = new SolidBrush(ColorTable.TextBoxSelectedBg))
                 {
                     //g.FillPath(b, path);
                     g.FillRectangle(b, bounds);
                 }
 
-                using (Pen p = new Pen(TextBoxColor(ribbon, ColorTable.TextBoxSelectedBorder, ColorTable.TextBoxSelectedBorder_2013)))
+                using (Pen p = new Pen(ColorTable.TextBoxSelectedBorder))
                 {
                     //g.DrawPath(p, path);
                     g.DrawRectangle(p, bounds);
@@ -3757,7 +3736,7 @@ namespace Majorsilence.Forms.Ribbons
             else if (e.Ribbon.ActualBorderMode == RibbonWindowMode.NonClientAreaCustomDrawn)
             {
                 using (StringFormat sf = StringFormatFactory.CenterNoWrapTrimEllipsis())
-                using (Brush b = new SolidBrush(ColorTable.FormCaptionText))
+                using (Brush b = new SolidBrush(ColorTable.FormBorder))
                 {
                     e.Graphics.DrawString(f.Text, ft, b, captionBar, sf);
                 }
@@ -4484,7 +4463,7 @@ namespace Majorsilence.Forms.Ribbons
                 }
             }
 
-            return text;
+            return text ?? string.Empty; // the shim's DrawString throws on null; GDI+ draws nothing
         }
 
         public override void OnRenderRibbonOrb(RibbonRenderEventArgs e)
@@ -5180,16 +5159,16 @@ namespace Majorsilence.Forms.Ribbons
                 {
                     if (t != null && (t.Selected || (t.Editing)))
                     {
-                        DrawTextBoxSelected(e.Graphics, t.TextBoxBounds, e.Ribbon);
+                        DrawTextBoxSelected(e.Graphics, t.TextBoxBounds);
                     }
                     else
                     {
-                        DrawTextBoxUnselected(e.Graphics, t.TextBoxBounds, e.Ribbon);
+                        DrawTextBoxUnselected(e.Graphics, t.TextBoxBounds);
                     }
                 }
                 else
                 {
-                    DrawTextBoxDisabled(e.Graphics, t.TextBoxBounds, e.Ribbon);
+                    DrawTextBoxDisabled(e.Graphics, t.TextBoxBounds);
                 }
 
                 DrawUpDownButtons(e.Graphics, t, e.Ribbon);
@@ -5205,17 +5184,17 @@ namespace Majorsilence.Forms.Ribbons
                 {
                     if (c != null && (c.Selected || c.DropDownVisible || c.Editing))
                     {
-                        DrawTextBoxSelected(e.Graphics, c.TextBoxBounds, e.Ribbon);
+                        DrawTextBoxSelected(e.Graphics, c.TextBoxBounds);
                     }
                     else
                     {
-                        DrawTextBoxUnselected(e.Graphics, c.TextBoxBounds, e.Ribbon);
+                        DrawTextBoxUnselected(e.Graphics, c.TextBoxBounds);
                     }
 
                 }
                 else
                 {
-                    DrawTextBoxDisabled(e.Graphics, c.TextBoxBounds, e.Ribbon);
+                    DrawTextBoxDisabled(e.Graphics, c.TextBoxBounds);
                 }
 
                 DrawComboBoxDropDown(e.Graphics, c, e.Ribbon);
@@ -5232,17 +5211,17 @@ namespace Majorsilence.Forms.Ribbons
                 {
                     if (t != null && (t.Selected || (t.Editing)))
                     {
-                        DrawTextBoxSelected(e.Graphics, t.TextBoxBounds, e.Ribbon);
+                        DrawTextBoxSelected(e.Graphics, t.TextBoxBounds);
                     }
                     else
                     {
-                        DrawTextBoxUnselected(e.Graphics, t.TextBoxBounds, e.Ribbon);
+                        DrawTextBoxUnselected(e.Graphics, t.TextBoxBounds);
                     }
 
                 }
                 else
                 {
-                    DrawTextBoxDisabled(e.Graphics, t.TextBoxBounds, e.Ribbon);
+                    DrawTextBoxDisabled(e.Graphics, t.TextBoxBounds);
                 }
 
                 #endregion
@@ -5304,14 +5283,10 @@ namespace Majorsilence.Forms.Ribbons
 
             if (foreColor.Equals(Color.Empty))
             {
-                // RibbonComboBox and RibbonUpDown both derive from RibbonTextBox, so this covers
-                // every item whose text sits on a text box background rather than the ribbon body.
-                bool onTextBox = e.Item is RibbonTextBox;
-
                 if (e.Ribbon.OrbStyle == RibbonOrbStyle.Office_2007 || e.Ribbon.OrbStyle == RibbonOrbStyle.Office_2010 || e.Ribbon.OrbStyle == RibbonOrbStyle.Office_2010_Extended)
-                    foreColor = GetTextColor(e.Item.Enabled, onTextBox && ColorTable.TextBoxText.HasValue ? ColorTable.TextBoxText.Value : ColorTable.Text);
+                    foreColor = GetTextColor(e.Item.Enabled, ColorTable.Text);
                 else if (e.Ribbon.OrbStyle == RibbonOrbStyle.Office_2013)
-                    foreColor = GetTextColor(e.Item.Enabled, onTextBox && ColorTable.TextBoxText_2013.HasValue ? ColorTable.TextBoxText_2013.Value : ColorTable.RibbonItemText_2013);
+                    foreColor = GetTextColor(e.Item.Enabled, ColorTable.RibbonItemText_2013);
             }
 
             using (SolidBrush b = new SolidBrush(foreColor))
